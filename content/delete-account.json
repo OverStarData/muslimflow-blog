@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-02",
+  "updatedAt": "2026-12-05",
   "appName": "Muslim Flow",
   "supportEmail": "muslimsites.contact@gmail.com",
   "developerName": "Mahmoud Kamal",
   "languages": {
     "en": {
       "title": "Delete your account",
-      "intro": "This page explains how to delete your Muslim Flow account and the data linked to it. A Muslim Flow account is needed only for the optional Community (Beta). Prayer times, Quran, planner and other worship features need no account.",
-      "updatedLabel": "Last updated 2026-11-02",
+      "intro": "This page explains how to delete your Muslim Flow account and the data linked to it. A Muslim Flow account is needed only for the optional Community (Beta). Prayer times, Quran, planner and other worship features need no account. Joining the optional Fajr campaign also creates a random member ID that you can delete here.",
+      "updatedLabel": "Last updated 2026-12-05",
       "developerLabel": "Developer",
       "sections": [
         {
@@ -28,6 +28,18 @@
             "Send an e-mail to muslimsites.contact@gmail.com from the e-mail address of your account.",
             "Use the subject “Delete my Muslim Flow account”.",
             "We delete the account within 30 days."
+          ]
+        },
+        {
+          "id": "fajr",
+          "title": "Delete your Fajr campaign data",
+          "description": "The Fajr campaign needs no account. Joining it creates a random member ID (like RF1234567) with a nickname and a country code. You can delete all of it.",
+          "items": [
+            "In the app: open Fajr > Settings > Delete my Fajr data and confirm. This option is shown from 7 days after you join.",
+            "By e-mail, at any time: write to muslimsites.contact@gmail.com with the subject “Delete my Fajr data” and your member ID (shown in the app), or your nickname and country. We delete it within 30 days.",
+            "What is deleted: your member record (member ID, nickname, country, time-zone offset, recovery code), your daily results and reports about you.",
+            "If you do not open the app for 90 days, your Fajr data is deleted automatically.",
+            "The alarm settings and Fajr history kept on your phone stay on your device; uninstalling the app or clearing its storage removes them."
           ]
         },
         {
@@ -71,8 +83,8 @@
     },
     "ar": {
       "title": "حذف حسابك",
-      "intro": "تشرح هذه الصفحة كيف تحذف حسابك في Muslim Flow والبيانات المرتبطة به. لا يلزم حساب في Muslim Flow إلا للمجتمع الاختياري (بيتا). أما أوقات الصلاة والقرآن والمخطط وبقية ميزات العبادة فلا تحتاج إلى حساب.",
-      "updatedLabel": "آخر تحديث 2026-11-02",
+      "intro": "تشرح هذه الصفحة كيف تحذف حسابك في Muslim Flow والبيانات المرتبطة به. لا يلزم حساب في Muslim Flow إلا للمجتمع الاختياري (بيتا). أما أوقات الصلاة والقرآن والمخطط وبقية ميزات العبادة فلا تحتاج إلى حساب. الانضمام إلى حملة الفجر الاختيارية ينشئ أيضًا معرّف عضو عشوائيًا يمكنك حذفه من هنا.",
+      "updatedLabel": "آخر تحديث 2026-12-05",
       "developerLabel": "المطوّر",
       "sections": [
         {
@@ -93,6 +105,18 @@
             "أرسل رسالة إلى muslimsites.contact@gmail.com من عنوان البريد الإلكتروني المرتبط بحسابك.",
             "اكتب في عنوان الرسالة: “Delete my Muslim Flow account”.",
             "نحذف الحساب خلال 30 يوماً."
+          ]
+        },
+        {
+          "id": "fajr",
+          "title": "حذف بيانات حملة الفجر",
+          "description": "حملة الفجر لا تحتاج إلى حساب. الانضمام إليها ينشئ معرّف عضو عشوائيًا (مثل RF1234567) مع اسم مستعار ورمز بلد. ويمكنك حذفها كلها.",
+          "items": [
+            "من التطبيق: افتح الفجر > الإعدادات > حذف بياناتي وأكّد. يظهر هذا الخيار بعد 7 أيام من انضمامك.",
+            "بالبريد الإلكتروني في أي وقت: اكتب إلى muslimsites.contact@gmail.com بعنوان «Delete my Fajr data» مع معرّف العضو (ظاهر في التطبيق) أو اسمك المستعار وبلدك. نحذفها خلال 30 يومًا.",
+            "ما يُحذف: سجلّ عضويتك (معرّف العضو والاسم المستعار والبلد وفرق التوقيت ورمز الاستعادة) ونتائجك اليومية والبلاغات المتعلقة بك.",
+            "إذا لم تفتح التطبيق 90 يومًا تُحذف بيانات الفجر تلقائيًا.",
+            "إعدادات المنبّه وسجلّ الفجر المحفوظان على هاتفك يبقيان على جهازك؛ ويزيلهما حذف التطبيق أو مسح بياناته."
           ]
         },
         {
@@ -136,8 +160,8 @@
     },
     "ms": {
       "title": "Padam akaun anda",
-      "intro": "Halaman ini menerangkan cara memadam akaun Muslim Flow anda dan data yang dipautkan kepadanya. Akaun Muslim Flow hanya diperlukan untuk Komuniti (Beta) pilihan. Waktu solat, al-Quran, perancang dan ciri ibadah yang lain tidak memerlukan akaun.",
-      "updatedLabel": "Dikemas kini terakhir 2026-11-02",
+      "intro": "Halaman ini menerangkan cara memadam akaun Muslim Flow anda dan data yang dipautkan kepadanya. Akaun Muslim Flow hanya diperlukan untuk Komuniti (Beta) pilihan. Waktu solat, al-Quran, perancang dan ciri ibadah yang lain tidak memerlukan akaun. Menyertai kempen Subuh pilihan juga mencipta ID ahli rawak yang boleh anda padam di sini.",
+      "updatedLabel": "Dikemas kini terakhir 2026-12-05",
       "developerLabel": "Pembangun",
       "sections": [
         {
@@ -158,6 +182,18 @@
             "Hantar e-mel ke muslimsites.contact@gmail.com daripada alamat e-mel akaun anda.",
             "Gunakan subjek “Delete my Muslim Flow account”.",
             "Kami memadam akaun itu dalam tempoh 30 hari."
+          ]
+        },
+        {
+          "id": "fajr",
+          "title": "Padam data kempen Subuh anda",
+          "description": "Kempen Subuh tidak memerlukan akaun. Menyertainya mencipta ID ahli rawak (seperti RF1234567) dengan nama samaran dan kod negara. Anda boleh memadam kesemuanya.",
+          "items": [
+            "Dalam aplikasi: buka Subuh > Tetapan > Padam data Subuh saya dan sahkan. Pilihan ini dipaparkan selepas 7 hari anda menyertai.",
+            "Melalui e-mel, pada bila-bila masa: tulis kepada muslimsites.contact@gmail.com dengan subjek “Delete my Fajr data” dan ID ahli anda (dipaparkan dalam aplikasi), atau nama samaran dan negara anda. Kami memadamnya dalam masa 30 hari.",
+            "Apa yang dipadam: rekod ahli anda (ID ahli, nama samaran, negara, beza zon waktu, kod pemulihan), keputusan harian anda dan laporan tentang anda.",
+            "Jika anda tidak membuka aplikasi selama 90 hari, data Subuh anda dipadam secara automatik.",
+            "Tetapan penggera dan sejarah Subuh yang disimpan pada telefon anda kekal pada peranti anda; menyahpasang aplikasi atau mengosongkan storannya membuangnya."
           ]
         },
         {
@@ -201,8 +237,8 @@
     },
     "es": {
       "title": "Eliminar tu cuenta",
-      "intro": "Esta página explica cómo eliminar tu cuenta de Muslim Flow y los datos vinculados a ella. La cuenta de Muslim Flow solo hace falta para la Comunidad (Beta), que es opcional. Los horarios de oración, el Corán, el planificador y las demás funciones de adoración no necesitan cuenta.",
-      "updatedLabel": "Última actualización 2026-11-02",
+      "intro": "Esta página explica cómo eliminar tu cuenta de Muslim Flow y los datos vinculados a ella. La cuenta de Muslim Flow solo hace falta para la Comunidad (Beta), que es opcional. Los horarios de oración, el Corán, el planificador y las demás funciones de adoración no necesitan cuenta. Unirte a la campaña de Fajr opcional también crea un ID de miembro aleatorio que puedes borrar aquí.",
+      "updatedLabel": "Última actualización 2026-12-05",
       "developerLabel": "Desarrollador",
       "sections": [
         {
@@ -223,6 +259,18 @@
             "Envía un correo a muslimsites.contact@gmail.com desde la dirección de correo electrónico de tu cuenta.",
             "Usa el asunto “Delete my Muslim Flow account”.",
             "Eliminamos la cuenta en un plazo de 30 días."
+          ]
+        },
+        {
+          "id": "fajr",
+          "title": "Elimina los datos de tu campaña de Fajr",
+          "description": "La campaña de Fajr no necesita cuenta. Unirte crea un ID de miembro aleatorio (como RF1234567) con un apodo y un código de país. Puedes borrarlo todo.",
+          "items": [
+            "En la app: abre Fajr > Ajustes > Borrar mis datos de Fajr y confirma. Esta opción se muestra a partir de 7 días después de unirte.",
+            "Por correo, en cualquier momento: escribe a muslimsites.contact@gmail.com con el asunto «Delete my Fajr data» y tu ID de miembro (se muestra en la app), o tu apodo y país. Lo borramos en un plazo de 30 días.",
+            "Qué se borra: tu registro de miembro (ID, apodo, país, diferencia horaria, código de recuperación), tus resultados diarios y las denuncias sobre ti.",
+            "Si no abres la app durante 90 días, tus datos de Fajr se borran automáticamente.",
+            "Los ajustes de la alarma y el historial de Fajr guardados en tu teléfono se quedan en tu dispositivo; desinstalar la app o borrar su almacenamiento los elimina."
           ]
         },
         {
@@ -266,8 +314,8 @@
     },
     "fr": {
       "title": "Supprimer votre compte",
-      "intro": "Cette page explique comment supprimer votre compte Muslim Flow et les données qui y sont liées. Un compte Muslim Flow n’est nécessaire que pour la Communauté (bêta), facultative. Les horaires de prière, le Coran, le planificateur et les autres fonctions d’adoration n’exigent aucun compte.",
-      "updatedLabel": "Dernière mise à jour 2026-11-02",
+      "intro": "Cette page explique comment supprimer votre compte Muslim Flow et les données qui y sont liées. Un compte Muslim Flow n’est nécessaire que pour la Communauté (bêta), facultative. Les horaires de prière, le Coran, le planificateur et les autres fonctions d’adoration n’exigent aucun compte. Rejoindre la campagne Fajr facultative crée aussi un identifiant de membre aléatoire que vous pouvez supprimer ici.",
+      "updatedLabel": "Dernière mise à jour 2026-12-05",
       "developerLabel": "Développeur",
       "sections": [
         {
@@ -288,6 +336,18 @@
             "Envoyez un e-mail à muslimsites.contact@gmail.com depuis l’adresse e-mail de votre compte.",
             "Utilisez l’objet « Delete my Muslim Flow account ».",
             "Nous supprimons le compte dans un délai de 30 jours."
+          ]
+        },
+        {
+          "id": "fajr",
+          "title": "Supprimer vos données de la campagne Fajr",
+          "description": "La campagne Fajr ne demande aucun compte. La rejoindre crée un identifiant de membre aléatoire (comme RF1234567) avec un pseudo et un code pays. Vous pouvez tout supprimer.",
+          "items": [
+            "Dans l’app : ouvrez Fajr > Réglages > Supprimer mes données Fajr et confirmez. Cette option apparaît 7 jours après l’inscription.",
+            "Par e-mail, à tout moment : écrivez à muslimsites.contact@gmail.com avec l’objet « Delete my Fajr data » et votre identifiant de membre (affiché dans l’app), ou votre pseudo et votre pays. Nous supprimons sous 30 jours.",
+            "Ce qui est supprimé : votre fiche de membre (identifiant, pseudo, pays, décalage horaire, code de récupération), vos résultats quotidiens et les signalements vous concernant.",
+            "Si vous n’ouvrez pas l’app pendant 90 jours, vos données Fajr sont supprimées automatiquement.",
+            "Les réglages d’alarme et l’historique Fajr conservés sur votre téléphone restent sur votre appareil ; désinstaller l’app ou vider son stockage les supprime."
           ]
         },
         {
@@ -331,8 +391,8 @@
     },
     "tr": {
       "title": "Hesabınızı silin",
-      "intro": "Bu sayfa, Muslim Flow hesabınızı ve hesaba bağlı verileri nasıl sileceğinizi açıklar. Muslim Flow hesabı yalnızca isteğe bağlı Topluluk (Beta) için gerekir. Namaz vakitleri, Kur'an, planlayıcı ve diğer ibadet özellikleri için hesap gerekmez.",
-      "updatedLabel": "Son güncelleme 2026-11-02",
+      "intro": "Bu sayfa, Muslim Flow hesabınızı ve hesaba bağlı verileri nasıl sileceğinizi açıklar. Muslim Flow hesabı yalnızca isteğe bağlı Topluluk (Beta) için gerekir. Namaz vakitleri, Kur'an, planlayıcı ve diğer ibadet özellikleri için hesap gerekmez. İsteğe bağlı Fecir kampanyasına katılmak, burada silebileceğiniz rastgele bir üye kimliği de oluşturur.",
+      "updatedLabel": "Son güncelleme 2026-12-05",
       "developerLabel": "Geliştirici",
       "sections": [
         {
@@ -353,6 +413,18 @@
             "Hesabınızın e-posta adresinden muslimsites.contact@gmail.com adresine bir e-posta gönderin.",
             "Konu olarak “Delete my Muslim Flow account” yazın.",
             "Hesabı 30 gün içinde sileriz."
+          ]
+        },
+        {
+          "id": "fajr",
+          "title": "Fecir kampanyası verilerinizi silin",
+          "description": "Fecir kampanyası hesap gerektirmez. Katılmak, takma ad ve ülke koduyla birlikte rastgele bir üye kimliği (RF1234567 gibi) oluşturur. Hepsini silebilirsiniz.",
+          "items": [
+            "Uygulamada: Fecir > Ayarlar > Fecir verilerimi sil yolunu açıp onaylayın. Bu seçenek katıldıktan 7 gün sonra görünür.",
+            "E-postayla, istediğiniz zaman: muslimsites.contact@gmail.com adresine “Delete my Fajr data” konusuyla ve üye kimliğinizle (uygulamada görünür) ya da takma adınız ve ülkenizle yazın. 30 gün içinde sileriz.",
+            "Silinenler: üye kaydınız (üye kimliği, takma ad, ülke, saat dilimi farkı, kurtarma kodu), günlük sonuçlarınız ve hakkınızdaki şikâyetler.",
+            "Uygulamayı 90 gün açmazsanız Fecir verileriniz otomatik olarak silinir.",
+            "Telefonunuzda saklanan alarm ayarları ve Fecir geçmişi cihazınızda kalır; uygulamayı kaldırmak veya depolamasını temizlemek bunları siler."
           ]
         },
         {
@@ -396,8 +468,8 @@
     },
     "id": {
       "title": "Hapus akun Anda",
-      "intro": "Halaman ini menjelaskan cara menghapus akun Muslim Flow Anda dan data yang terkait. Akun Muslim Flow hanya diperlukan untuk Komunitas (Beta) yang opsional. Waktu salat, Al-Qur'an, perencana, dan fitur ibadah lainnya tidak memerlukan akun.",
-      "updatedLabel": "Terakhir diperbarui 2026-11-02",
+      "intro": "Halaman ini menjelaskan cara menghapus akun Muslim Flow Anda dan data yang terkait. Akun Muslim Flow hanya diperlukan untuk Komunitas (Beta) yang opsional. Waktu salat, Al-Qur'an, perencana, dan fitur ibadah lainnya tidak memerlukan akun. Bergabung dengan kampanye Subuh opsional juga membuat ID anggota acak yang dapat Anda hapus di sini.",
+      "updatedLabel": "Terakhir diperbarui 2026-12-05",
       "developerLabel": "Pengembang",
       "sections": [
         {
@@ -418,6 +490,18 @@
             "Kirim email ke muslimsites.contact@gmail.com dari alamat email akun Anda.",
             "Gunakan subjek “Delete my Muslim Flow account”.",
             "Kami menghapus akun dalam waktu 30 hari."
+          ]
+        },
+        {
+          "id": "fajr",
+          "title": "Hapus data kampanye Subuh Anda",
+          "description": "Kampanye Subuh tidak memerlukan akun. Bergabung membuat ID anggota acak (seperti RF1234567) dengan nama panggilan dan kode negara. Anda dapat menghapus semuanya.",
+          "items": [
+            "Di aplikasi: buka Subuh > Pengaturan > Hapus data Subuh saya lalu konfirmasi. Opsi ini muncul 7 hari setelah Anda bergabung.",
+            "Lewat e-mail, kapan saja: tulis ke muslimsites.contact@gmail.com dengan subjek “Delete my Fajr data” dan ID anggota Anda (terlihat di aplikasi), atau nama panggilan dan negara Anda. Kami menghapusnya dalam 30 hari.",
+            "Yang dihapus: catatan anggota Anda (ID anggota, nama panggilan, negara, selisih zona waktu, kode pemulihan), hasil harian Anda, dan laporan tentang Anda.",
+            "Jika Anda tidak membuka aplikasi selama 90 hari, data Subuh Anda dihapus otomatis.",
+            "Pengaturan alarm dan riwayat Subuh yang tersimpan di ponsel Anda tetap di perangkat Anda; menghapus aplikasi atau mengosongkan penyimpanannya menghilangkannya."
           ]
         },
         {
@@ -461,8 +545,8 @@
     },
     "ur": {
       "title": "اپنا اکاؤنٹ حذف کریں",
-      "intro": "یہ صفحہ بتاتا ہے کہ اپنا Muslim Flow اکاؤنٹ اور اس سے جڑا ڈیٹا کیسے حذف کیا جائے۔ Muslim Flow اکاؤنٹ صرف اختیاری کمیونٹی (بیٹا) کے لیے درکار ہے۔ اوقاتِ نماز، قرآن، پلانر اور عبادت کی دیگر خصوصیات کے لیے اکاؤنٹ کی ضرورت نہیں۔",
-      "updatedLabel": "آخری بار اپ ڈیٹ 2026-11-02",
+      "intro": "یہ صفحہ بتاتا ہے کہ اپنا Muslim Flow اکاؤنٹ اور اس سے جڑا ڈیٹا کیسے حذف کیا جائے۔ Muslim Flow اکاؤنٹ صرف اختیاری کمیونٹی (بیٹا) کے لیے درکار ہے۔ اوقاتِ نماز، قرآن، پلانر اور عبادت کی دیگر خصوصیات کے لیے اکاؤنٹ کی ضرورت نہیں۔ اختیاری فجر مہم میں شامل ہونے سے ایک بے ترتیب ممبر آئی ڈی بھی بنتی ہے جسے آپ یہاں حذف کر سکتے ہیں۔",
+      "updatedLabel": "آخری بار اپ ڈیٹ 2026-12-05",
       "developerLabel": "ڈیولپر",
       "sections": [
         {
@@ -483,6 +567,18 @@
             "اپنے اکاؤنٹ کے ای میل پتے سے muslimsites.contact@gmail.com پر ای میل بھیجیں۔",
             "موضوع (سبجیکٹ) میں “Delete my Muslim Flow account” لکھیں۔",
             "ہم اکاؤنٹ 30 دن کے اندر حذف کر دیتے ہیں۔"
+          ]
+        },
+        {
+          "id": "fajr",
+          "title": "اپنی فجر مہم کا ڈیٹا حذف کریں",
+          "description": "فجر مہم اکاؤنٹ نہیں مانگتی۔ شامل ہونے سے عرفی نام اور ملک کوڈ کے ساتھ ایک بے ترتیب ممبر آئی ڈی (جیسے RF1234567) بنتی ہے۔ آپ سب کچھ حذف کر سکتے ہیں۔",
+          "items": [
+            "ایپ میں: فجر > سیٹنگز > میرا فجر ڈیٹا حذف کریں کھولیں اور تصدیق کریں۔ یہ آپشن شمولیت کے 7 دن بعد نظر آتا ہے۔",
+            "ای میل سے، کسی بھی وقت: muslimsites.contact@gmail.com پر موضوع “Delete my Fajr data” کے ساتھ اپنی ممبر آئی ڈی (ایپ میں نظر آتی ہے) یا اپنے عرفی نام اور ملک کے ساتھ لکھیں۔ ہم 30 دن میں حذف کر دیتے ہیں۔",
+            "جو حذف ہوتا ہے: آپ کا ممبر ریکارڈ (ممبر آئی ڈی، عرفی نام، ملک، ٹائم زون کا فرق، ریکوری کوڈ)، آپ کے روزانہ نتائج اور آپ کے بارے میں شکایات۔",
+            "اگر آپ 90 دن تک ایپ نہ کھولیں تو آپ کا فجر ڈیٹا خود بخود حذف ہو جاتا ہے۔",
+            "آپ کے فون پر محفوظ الارم کی ترتیبات اور فجر کی تاریخ آپ کے آلے پر رہتی ہے؛ ایپ ہٹانے یا اس کا اسٹوریج صاف کرنے سے ختم ہو جاتی ہے۔"
           ]
         },
         {
