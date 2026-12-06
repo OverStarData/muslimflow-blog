@@ -1,37 +1,37 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "appName": "Muslim Flow",
   "developerName": "Mahmoud Kamal",
   "supportEmail": "muslimsites.contact@gmail.com",
   "languages": {
     "en": {
       "title": "Privacy Policy",
-      "intro": "Muslim Flow works without an account. An account is needed only for the optional Community (Beta). This page explains in plain language what the app uses on your device, what it sends over the internet, what the Community stores, and the choices you have.",
-      "updatedLabel": "Last updated 2026-12-05",
+      "intro": "Muslim Flow works without an account. An account is needed only for the optional Community (Beta). This page explains in plain language what the app uses on your device, what it sends over the internet, what the Community and Fajr Men store, and the choices you have.",
+      "updatedLabel": "Last updated 2026-12-06",
       "highlights": [
         {
           "title": "Account only for Community",
-          "text": "Prayer times, Quran, adhkar and Qibla work without signing up. An account is needed only to join the Community."
+          "text": "Prayer times, Quran, adhkar, Qibla and Fajr Men work without signing up. An account is needed only to join the Community."
         },
         {
           "title": "No ads or tracking",
           "text": "The app has no advertising, analytics or crash-reporting tools."
         },
         {
-          "title": "Worship data stays on your device",
-          "text": "Settings, progress and favorites are stored locally. Only what you post in the Community is stored online."
+          "title": "Most data stays on your device",
+          "text": "Settings, progress and favorites are stored locally. Online, only what you post in the Community and, if you join Fajr Men, the Fajr days you record are stored."
         }
       ],
       "sections": [
         {
           "id": "overview",
           "title": "What this policy covers",
-          "description": "Muslim Flow is a prayer, Quran, Qibla, adhkar and daily-worship app. It does not build a profile about you. To work, it uses your location while the app is open, storage on your device and a few public content services described below. If you choose to join the Community, it also uses an online account.",
+          "description": "Muslim Flow is a prayer, Quran, Qibla, adhkar and daily-worship app. It does not build a profile about you. To work, it uses your location while the app is open, storage on your device and a few public content services described below. If you choose to join the Community, it also uses an online account. If you join Fajr Men, it keeps a small member record online (no account).",
           "items": [
             "No account is needed for prayer times, Quran, Qibla, adhkar or the other worship tools.",
             "An account is needed only for the optional Community (Beta). Community data is stored online on our server, which is hosted by Supabase.",
-            "Everything else you save stays on your device unless you choose to share it.",
-            "The optional Fajr campaign needs no account. If you join it, a random member ID, your country code and a nickname are stored on our server (see the Fajr section)."
+            "Fajr Men (the wake-up for Fajr campaign) is optional too and needs no account. If you join, a random member ID, your country and your wake-up check-ins are stored on our server. See the Fajr Men part.",
+            "Everything else you save stays on your device unless you choose to share it."
           ]
         },
         {
@@ -54,6 +54,7 @@
           "items": [
             "The adhan, prayer reminders, day-planner reminders and Islamic-event reminders are local notifications. No push-notification server is used.",
             "On Android the app may ask for permission to schedule exact alarms so the adhan sounds on time.",
+            "Fajr Men: if you turn the wake-up alarm on, its rings are local alarms scheduled on your device (nothing about them is sent to us). On Android a ring can open over the lock screen like an alarm or call screen, and the app may ask for permission to do that and to schedule exact alarms. You can turn the alarm off in Fajr Men > Settings or in your device settings.",
             "Notifications are optional. You can turn prayer notifications off in Settings or in your device settings.",
             "Blog notifications are also local: the app reads the times of upcoming posts from the blog and schedules them on your device. You can turn them off in Settings."
           ]
@@ -76,15 +77,19 @@
         },
         {
           "id": "fajr",
-          "title": "Fajr campaign (optional)",
-          "description": "The Fajr tab sets a wake-up alarm for Fajr. Joining the shared campaign and seeing the country and world counts is optional; the alarm works on your device without joining.",
+          "title": "Fajr Men (wake-up for Fajr)",
+          "description": "Optional. Joining needs no account, e-mail address or sign-in.",
           "items": [
-            "The wake-up alarm is made of local notifications on your device. Its time comes from the prayer times already on your phone, and nothing is sent to us for the alarm itself.",
-            "If you join, our server stores a random member ID (shown like RF1234567), a secret code created when you join (only its hash is kept; the app keeps the code on your device), your country code, a nickname, your phone’s time-zone offset, the date you joined, and for each day whether you tapped “I’m awake” and when. If you create the optional recovery code, only its hash is stored.",
-            "For the Fajr campaign we do not collect your name, e-mail address, phone number, exact location, contacts or any sign-in. Your location and prayer-time settings stay on your device.",
-            "Your nickname and country can be seen by others in the campaign lists, and your country adds to the world numbers. You can choose not to appear in the people list. Nicknames are checked and cannot contain links or phone numbers. A member reported by three people is hidden from the lists.",
-            "You can delete your Fajr data yourself in the app: Fajr > Settings > Delete my Fajr data (shown from 7 days after you join). You can also ask us by e-mail at any time; see the Delete your account page. Members who do not open the app for 90 days are removed automatically.",
-            "Deleting removes your member record, your daily results and reports about you. We do not sell this data, and there are no ads or analytics in it. Results are self-reported."
+            "Fajr Men is a wake-up for Fajr campaign: you set a gentle alarm, tap “I’m awake”, and see how many people in your country and worldwide woke with you. You can use the whole app without joining.",
+            "When you join, the app sends to our server (hosted by Supabase) a country you choose (suggested from your phone’s region setting, not from GPS) and your phone’s time-zone offset. The server makes a random member ID and a nickname for you (for example EarlyRiser482).",
+            "The app also makes a random secret key. It stays in your phone’s secure storage, and the server keeps only a one-way hash of it, which is how the server knows a request comes from you. Because there is no sign-in, this key is your only proof, so it is removed from your phone when you delete your Fajr data.",
+            "Each day the server records the date, whether you woke or missed, the time you tapped “I’m awake” and which ring it was. It also keeps when you joined, when you last changed your country or nickname, and when the app last said you are still using it (at most about every 12 hours while the app is open).",
+            "If you create a recovery code (optional), only a one-way hash of it is kept. With the code and your member ID you can restore your place and the last 60 days on a new phone.",
+            "This is used only to run the campaign: to count how many people woke today in each country and worldwide, to show your own days, and to restore your place. Other people see only the totals per country and worldwide. Your nickname and member ID are not shown to other people in this version of the app.",
+            "No name, e-mail address, phone number, GPS location, device identifier or advertising ID is collected for Fajr Men. Like any online service, the server sees your IP address when your phone connects; it is not saved with your Fajr record.",
+            "Your alarm settings, tone and recent days are also kept on your phone, and the rings are scheduled on your device. Your Fajr time comes from the prayer-times feature, and the alarm does not send your location to the Fajr Men server.",
+            "No ads, no tracking and no third-party analytics in Fajr Men. We do not sell, rent or share this information with anyone; our hosting provider Supabase stores it for us.",
+            "Deleting: in Fajr Men open Settings and tap Delete my Fajr data (it appears after 7 days in the campaign). This deletes your member record, your daily records and your recovery code from our server at once, and removes everything about Fajr Men from your phone. If you do not open the app for 90 days, the server deletes your record by itself. Uninstalling the app alone does not delete the server record before that 90-day clean-up, so use the button first. If you cannot use the button, write to the privacy e-mail below with your member ID (in Fajr Men > Settings) and we will delete it."
           ]
         },
         {
@@ -165,6 +170,7 @@
             "A post or comment you delete yourself is deleted from our database and its files are removed. If a report about it is still open, it is kept until the report is decided, then deleted. Content removed by moderators is kept for up to 30 days for review and then deleted.",
             "Accounts that are not opened for 3 months are deleted automatically with everything in them (team members and suspended accounts are not deleted this way). Sign-ups that never confirm their e-mail are deleted after 7 days.",
             "Some records may be kept when needed to keep the Community safe: reports, moderator actions, and the e-mail address of an account that was suspended, so it cannot sign up again.",
+            "Fajr Men: delete your data in Fajr Men > Settings > Delete my Fajr data (shown after 7 days in the campaign), or it is deleted automatically after 90 days without opening the app. See the Fajr Men part.",
             "If you cannot open the app, write to the privacy e-mail below from your account address and we will delete the account."
           ]
         },
@@ -175,6 +181,7 @@
           "items": [
             "The app connects to content services over secure HTTPS connections.",
             "Community data is protected by access rules in the database, and your password is stored only in hashed form by the sign-in provider.",
+            "Fajr Men: the server keeps only a one-way hash of your secret key (the key itself stays in your phone’s secure storage), and the Fajr tables can be read or changed only through the server’s checked functions.",
             "Your device lock screen is the best protection for data stored on your device. Use a strong, unique password for your account."
           ]
         },
@@ -183,7 +190,7 @@
           "title": "Children",
           "description": "The app is suitable for all ages.",
           "items": [
-            "The worship features collect no personal information from anyone, including children.",
+            "The worship features collect no personal information from anyone, including children. Fajr Men asks for no name, e-mail address or sign-in; it keeps only a random member ID, a country and wake-up check-ins.",
             "The Community is not meant for children under 13. Please do not create an account if you are under 13. If we learn that an account belongs to a child under 13, we delete it."
           ]
         },
@@ -196,7 +203,8 @@
             "Turn prayer notifications and Qibla sound or vibration off in Settings.",
             "Use the app offline: Quran text, duas and downloaded audio work without an internet connection.",
             "Edit your profile, delete your posts, and block, mute or report people inside the Community.",
-            "Delete your Community account in the app, or ask us by e-mail. Clear local data in your device settings, or uninstall the app."
+            "Delete your Community account in the app, or ask us by e-mail. Clear local data in your device settings, or uninstall the app.",
+            "Leave Fajr Men at any time with Fajr Men > Settings > Delete my Fajr data, or just turn the wake-up alarm off."
           ]
         },
         {
@@ -214,32 +222,32 @@
     },
     "ar": {
       "title": "سياسة الخصوصية",
-      "intro": "يعمل Muslim Flow دون حساب، ولا يلزم الحساب إلا للمجتمع (تجريبي) الاختياري. تشرح هذه الصفحة بلغة واضحة ما يستخدمه التطبيق على جهازك، وما يرسله عبر الإنترنت، وما يخزّنه المجتمع، والخيارات المتاحة لك.",
-      "updatedLabel": "آخر تحديث 2026-12-05",
+      "intro": "يعمل Muslim Flow دون حساب، ولا يلزم الحساب إلا للمجتمع (تجريبي) الاختياري. تشرح هذه الصفحة بلغة واضحة ما يستخدمه التطبيق على جهازك، وما يرسله عبر الإنترنت، وما يخزّنه المجتمع و«رجال الفجر»، والخيارات المتاحة لك.",
+      "updatedLabel": "آخر تحديث 2026-12-06",
       "highlights": [
         {
           "title": "الحساب للمجتمع فقط",
-          "text": "أوقات الصلاة والقرآن والأذكار والقبلة تعمل دون تسجيل. ولا يلزم الحساب إلا للانضمام إلى المجتمع."
+          "text": "أوقات الصلاة والقرآن والأذكار والقبلة و«رجال الفجر» تعمل دون تسجيل. ولا يلزم الحساب إلا للانضمام إلى المجتمع."
         },
         {
           "title": "بلا إعلانات ولا تتبّع",
           "text": "لا يحتوي التطبيق على إعلانات ولا أدوات تحليلات ولا أدوات تقارير الأعطال."
         },
         {
-          "title": "بيانات العبادة تبقى على جهازك",
-          "text": "تُحفظ الإعدادات والتقدّم والمفضلات محليًا. ولا يُخزَّن عبر الإنترنت إلا ما تنشره في المجتمع."
+          "title": "معظم البيانات تبقى على جهازك",
+          "text": "تُحفظ الإعدادات والتقدّم والمفضلات محليًا. ولا يُخزَّن عبر الإنترنت إلا ما تنشره في المجتمع، وأيام الاستيقاظ التي تسجّلها في «رجال الفجر» إن انضممت إليها."
         }
       ],
       "sections": [
         {
           "id": "overview",
           "title": "ما الذي تشمله هذه السياسة",
-          "description": "Muslim Flow تطبيق للصلاة والقرآن والقبلة والأذكار والعبادات اليومية. لا يبني ملفًا شخصيًا عنك. ولكي يعمل يستخدم موقعك أثناء فتح التطبيق، ومساحة التخزين على جهازك، وبعض خدمات المحتوى العامة الموضحة أدناه. وإذا اخترت الانضمام إلى المجتمع، فإنه يستخدم أيضًا حسابًا عبر الإنترنت.",
+          "description": "Muslim Flow تطبيق للصلاة والقرآن والقبلة والأذكار والعبادات اليومية. لا يبني ملفًا شخصيًا عنك. ولكي يعمل يستخدم موقعك أثناء فتح التطبيق، ومساحة التخزين على جهازك، وبعض خدمات المحتوى العامة الموضحة أدناه. وإذا اخترت الانضمام إلى المجتمع، فإنه يستخدم أيضًا حسابًا عبر الإنترنت. وإذا انضممت إلى «رجال الفجر» فإنه يحتفظ عبر الإنترنت بسجل عضوية صغير (دون حساب).",
           "items": [
             "لا حاجة إلى حساب لأوقات الصلاة أو القرآن أو القبلة أو الأذكار أو بقية أدوات العبادة.",
             "لا يلزم الحساب إلا للمجتمع (تجريبي) الاختياري. وتُخزَّن بيانات المجتمع عبر الإنترنت على خادمنا المستضاف لدى Supabase.",
-            "كل ما عدا ذلك مما تحفظه يبقى على جهازك ما لم تقرر مشاركته.",
-            "حملة الفجر اختيارية ولا تحتاج إلى حساب. إذا انضممت إليها يُخزَّن على خادمنا معرّف عضو عشوائي ورمز بلدك واسم مستعار (انظر قسم الفجر)."
+            "«رجال الفجر» (حملة الاستيقاظ لصلاة الفجر) اختيارية أيضًا ولا تحتاج إلى حساب. وإذا انضممت فسيُخزَّن على خادمنا رقم عضوية عشوائي وبلدك وتسجيلات استيقاظك. راجع قسم «رجال الفجر».",
+            "كل ما عدا ذلك مما تحفظه يبقى على جهازك ما لم تقرر مشاركته."
           ]
         },
         {
@@ -262,6 +270,7 @@
           "items": [
             "الأذان وتذكيرات الصلاة وتذكيرات مخطط اليوم وتذكيرات المناسبات الإسلامية كلها إشعارات محلية. ولا يُستخدم خادم إشعارات.",
             "على أندرويد قد يطلب التطبيق إذن جدولة المنبّهات الدقيقة ليُرفع الأذان في وقته.",
+            "رجال الفجر: إذا شغّلت منبّه الاستيقاظ فإن رنّاته منبّهات محلية تُجدول على جهازك (ولا يُرسل إلينا شيء عنها). وعلى أندرويد قد تفتح الرنّة فوق شاشة القفل مثل شاشة المنبّه أو المكالمة، وقد يطلب التطبيق إذنًا لذلك ولجدولة المنبّهات الدقيقة. ويمكنك إيقاف المنبّه من «رجال الفجر» > الإعدادات أو من إعدادات جهازك.",
             "الإشعارات اختيارية. يمكنك إيقاف إشعارات الصلاة من الإعدادات أو من إعدادات جهازك.",
             "إشعارات المدوّنة محلية أيضًا: يقرأ التطبيق مواعيد المنشورات القادمة من المدوّنة ويجدولها على جهازك. يمكنك إيقافها من الإعدادات."
           ]
@@ -284,15 +293,19 @@
         },
         {
           "id": "fajr",
-          "title": "حملة الفجر (اختيارية)",
-          "description": "يضبط تبويب الفجر منبّهًا للاستيقاظ لصلاة الفجر. الانضمام إلى الحملة المشتركة ورؤية أعداد بلدك والعالم اختياري؛ ويعمل المنبّه على جهازك دون الانضمام.",
+          "title": "رجال الفجر (الاستيقاظ لصلاة الفجر)",
+          "description": "اختياري. الانضمام لا يتطلب حسابًا ولا بريدًا إلكترونيًا ولا تسجيل دخول.",
           "items": [
-            "منبّه الاستيقاظ مكوّن من إشعارات محلية على جهازك. يأتي وقته من مواقيت الصلاة الموجودة على هاتفك أصلًا، ولا يُرسَل إلينا شيء من أجل المنبّه نفسه.",
-            "إذا انضممت يخزّن خادمنا معرّف عضو عشوائيًا (يظهر مثل RF1234567)، ورمزًا سريًا يُنشأ عند الانضمام (نحتفظ ببصمته المشفّرة فقط ويحتفظ التطبيق بالرمز على جهازك)، ورمز بلدك، واسمًا مستعارًا، وفرق التوقيت لهاتفك، وتاريخ انضمامك، ولكل يوم هل ضغطت «أنا مستيقظ» ومتى. وإذا أنشأت رمز الاستعادة الاختياري فتُخزَّن بصمته فقط.",
-            "لا نجمع لحملة الفجر اسمك ولا بريدك الإلكتروني ولا رقم هاتفك ولا موقعك الدقيق ولا جهات اتصالك ولا أي تسجيل دخول. يبقى موقعك وإعدادات مواقيت الصلاة على جهازك.",
-            "يمكن للآخرين رؤية اسمك المستعار وبلدك في قوائم الحملة، ويُحتسب بلدك في أرقام العالم. يمكنك اختيار ألا تظهر في قائمة الأشخاص. تُفحص الأسماء المستعارة ولا يجوز أن تحتوي روابط أو أرقام هواتف. العضو الذي يُبلَّغ عنه من ثلاثة أشخاص يُخفى من القوائم.",
-            "يمكنك حذف بيانات الفجر بنفسك من التطبيق: الفجر > الإعدادات > حذف بياناتي (يظهر بعد 7 أيام من انضمامك). ويمكنك أيضًا طلب ذلك بالبريد الإلكتروني في أي وقت؛ انظر صفحة حذف الحساب. ويُحذف العضو تلقائيًا إذا لم يفتح التطبيق 90 يومًا.",
-            "يؤدي الحذف إلى إزالة سجلّ عضويتك ونتائجك اليومية والبلاغات المتعلقة بك. لا نبيع هذه البيانات، ولا توجد فيها إعلانات ولا تحليلات. النتائج يُبلغ عنها الأعضاء بأنفسهم."
+            "«رجال الفجر» حملة للاستيقاظ لصلاة الفجر: تضبط منبّهًا لطيفًا، وتضغط «أنا مستيقظ»، وترى كم شخصًا في بلدك وفي العالم استيقظ معك. ويمكنك استخدام التطبيق كله دون الانضمام.",
+            "عند الانضمام يرسل التطبيق إلى خادمنا (المستضاف لدى Supabase) البلد الذي تختاره (مقترحًا من إعداد المنطقة في هاتفك لا من GPS) وفرق التوقيت الزمني لهاتفك. ثم يُنشئ الخادم لك رقم عضوية عشوائيًا ولقبًا (مثل EarlyRiser482).",
+            "ينشئ التطبيق أيضًا مفتاحًا سريًا عشوائيًا يبقى في التخزين الآمن لهاتفك، ولا يحتفظ الخادم إلا ببصمة أحادية الاتجاه (Hash) منه، وبها يعرف أن الطلب صادر منك. وبما أنه لا يوجد تسجيل دخول، فهذا المفتاح هو إثباتك الوحيد، ولذلك يُزال من هاتفك عند حذف بياناتك.",
+            "في كل يوم يسجّل الخادم التاريخ، وهل استيقظت أم فاتك الاستيقاظ، ووقت ضغطك على «أنا مستيقظ»، ورقم الرنّة. ويحتفظ أيضًا بتاريخ انضمامك، وآخر مرة غيّرت فيها بلدك أو لقبك، وآخر مرة أبلغ فيها التطبيق أنك ما زلت تستخدمه (مرة كل 12 ساعة تقريبًا على الأكثر أثناء فتح التطبيق).",
+            "إذا أنشأت رمز استعادة (اختياريًا) فلا يُحفظ منه إلا بصمة أحادية الاتجاه. وبالرمز مع رقم عضويتك يمكنك استعادة مكانك وآخر 60 يومًا على هاتف جديد.",
+            "يُستخدم ذلك فقط لتشغيل الحملة: لعدّ من استيقظ اليوم في كل بلد وفي العالم، ولعرض أيامك أنت، ولاستعادة مكانك. ولا يرى الآخرون إلا الأعداد الإجمالية لكل بلد وللعالم. ولا يظهر لقبك ولا رقم عضويتك للآخرين في هذا الإصدار من التطبيق.",
+            "لا يُجمع لـ«رجال الفجر» اسم ولا بريد إلكتروني ولا رقم هاتف ولا موقع GPS ولا معرّف جهاز ولا معرّف إعلانات. وكأي خدمة عبر الإنترنت، يرى الخادم عنوان IP عند اتصال هاتفك، ولا يُحفظ مع سجلّك في «رجال الفجر».",
+            "تُحفظ إعدادات المنبّه والنغمة وأيامك الأخيرة على هاتفك أيضًا، وتُجدول الرنّات على جهازك. ويأتي وقت الفجر من ميزة أوقات الصلاة، ولا يرسل المنبّه موقعك إلى خادم «رجال الفجر».",
+            "لا إعلانات ولا تتبّع ولا أدوات تحليلات من أطراف ثالثة في «رجال الفجر». ولا نبيع هذه المعلومات ولا نؤجرها ولا نشاركها مع أحد؛ ويخزّنها لنا مزوّد الاستضافة Supabase.",
+            "الحذف: افتح الإعدادات في «رجال الفجر» واضغط «حذف بياناتي» (يظهر بعد 7 أيام من الانضمام). فيُحذف فورًا من خادمنا سجل عضويتك وسجلاتك اليومية ورمز الاستعادة، ويُزال من هاتفك كل ما يخص «رجال الفجر». وإذا لم تفتح التطبيق مدة 90 يومًا يحذف الخادم سجلك تلقائيًا. وحذف التطبيق وحده لا يحذف السجل من الخادم قبل هذا التنظيف الذي يجري بعد 90 يومًا، فاستخدم الزر أولًا. وإن تعذّر عليك استخدام الزر فراسل بريد الخصوصية أدناه ومعك رقم عضويتك (في «رجال الفجر» > الإعدادات) وسنحذفه."
           ]
         },
         {
@@ -383,6 +396,7 @@
           "items": [
             "يتصل التطبيق بخدمات المحتوى عبر اتصالات HTTPS آمنة.",
             "تحمي بيانات المجتمع قواعد وصول في قاعدة البيانات، ولا تُخزَّن كلمة مرورك لدى مزوّد تسجيل الدخول إلا في صورة مُجزَّأة (Hash).",
+            "رجال الفجر: يحتفظ الخادم ببصمة أحادية الاتجاه من مفتاحك السري فقط، ويبقى المفتاح نفسه في التخزين الآمن لهاتفك، ولا يمكن قراءة جداول «رجال الفجر» أو تعديلها إلا عبر دوال الخادم التي تتحقق من الطلب.",
             "قفل شاشة جهازك هو أفضل وسيلة لحماية البيانات المخزّنة عليه. واستخدم كلمة مرور قوية وفريدة لحسابك."
           ]
         },
@@ -391,7 +405,7 @@
           "title": "الأطفال",
           "description": "التطبيق مناسب لجميع الأعمار.",
           "items": [
-            "لا تجمع ميزات العبادة معلومات شخصية من أي شخص، بمن فيهم الأطفال.",
+            "لا تجمع ميزات العبادة معلومات شخصية من أي شخص، بمن فيهم الأطفال. ولا تطلب «رجال الفجر» اسمًا ولا بريدًا إلكترونيًا ولا تسجيل دخول؛ وتحتفظ فقط برقم عضوية عشوائي وبلد وتسجيلات استيقاظ.",
             "المجتمع غير موجّه للأطفال دون سن 13. فلا تنشئ حسابًا إن كان عمرك أقل من 13 عامًا. وإذا علمنا أن حسابًا يخص طفلًا دون 13 عامًا فإننا نحذفه."
           ]
         },
@@ -404,7 +418,8 @@
             "أوقف إشعارات الصلاة وصوت القبلة أو اهتزازها من الإعدادات.",
             "استخدم التطبيق دون اتصال: نص القرآن والأدعية والصوتيات المحمّلة تعمل دون إنترنت.",
             "عدّل ملفك الشخصي، واحذف منشوراتك، واحظر الأشخاص أو اكتمهم أو أبلغ عنهم داخل المجتمع.",
-            "احذف حسابك في المجتمع من التطبيق، أو اطلب ذلك منا بالبريد الإلكتروني. وامسح البيانات المحلية من إعدادات جهازك، أو احذف التطبيق."
+            "احذف حسابك في المجتمع من التطبيق، أو اطلب ذلك منا بالبريد الإلكتروني. وامسح البيانات المحلية من إعدادات جهازك، أو احذف التطبيق.",
+            "اترك «رجال الفجر» في أي وقت من الإعدادات > حذف بياناتي، أو أوقف منبّه الاستيقاظ."
           ]
         },
         {
@@ -422,32 +437,32 @@
     },
     "ms": {
       "title": "Dasar Privasi",
-      "intro": "Muslim Flow berfungsi tanpa akaun. Akaun hanya diperlukan untuk Komuniti (Beta) pilihan. Halaman ini menerangkan dengan bahasa yang mudah apa yang digunakan oleh aplikasi pada peranti anda, apa yang dihantar melalui internet, apa yang disimpan oleh Komuniti, dan pilihan yang anda ada.",
-      "updatedLabel": "Dikemas kini terakhir 2026-12-05",
+      "intro": "Muslim Flow berfungsi tanpa akaun. Akaun hanya diperlukan untuk Komuniti (Beta) pilihan. Halaman ini menerangkan dengan bahasa yang mudah apa yang digunakan oleh aplikasi pada peranti anda, apa yang dihantar melalui internet, apa yang disimpan oleh Komuniti dan Rijal al-Fajr, dan pilihan yang anda ada.",
+      "updatedLabel": "Dikemas kini terakhir 2026-12-06",
       "highlights": [
         {
           "title": "Akaun hanya untuk Komuniti",
-          "text": "Waktu solat, al-Quran, zikir dan kiblat berfungsi tanpa mendaftar. Akaun hanya diperlukan untuk menyertai Komuniti."
+          "text": "Waktu solat, al-Quran, zikir, kiblat dan Rijal al-Fajr berfungsi tanpa mendaftar. Akaun hanya diperlukan untuk menyertai Komuniti."
         },
         {
           "title": "Tiada iklan atau penjejakan",
           "text": "Aplikasi ini tidak mempunyai iklan, analitik atau alat pelaporan ranap."
         },
         {
-          "title": "Data ibadah kekal pada peranti anda",
-          "text": "Tetapan, kemajuan dan kegemaran disimpan setempat. Hanya hantaran anda dalam Komuniti disimpan dalam talian."
+          "title": "Kebanyakan data kekal pada peranti anda",
+          "text": "Tetapan, kemajuan dan kegemaran disimpan setempat. Dalam talian, hanya hantaran anda dalam Komuniti dan, jika anda menyertai Rijal al-Fajr, hari-hari Subuh yang anda rekodkan disimpan."
         }
       ],
       "sections": [
         {
           "id": "overview",
           "title": "Apa yang dilindungi dasar ini",
-          "description": "Muslim Flow ialah aplikasi solat, al-Quran, kiblat, zikir dan ibadah harian. Ia tidak membina profil tentang anda. Untuk berfungsi, ia menggunakan lokasi anda semasa aplikasi dibuka, storan pada peranti anda dan beberapa perkhidmatan kandungan awam yang diterangkan di bawah. Jika anda memilih untuk menyertai Komuniti, ia juga menggunakan akaun dalam talian.",
+          "description": "Muslim Flow ialah aplikasi solat, al-Quran, kiblat, zikir dan ibadah harian. Ia tidak membina profil tentang anda. Untuk berfungsi, ia menggunakan lokasi anda semasa aplikasi dibuka, storan pada peranti anda dan beberapa perkhidmatan kandungan awam yang diterangkan di bawah. Jika anda memilih untuk menyertai Komuniti, ia juga menggunakan akaun dalam talian. Jika anda menyertai Rijal al-Fajr, ia menyimpan rekod ahli yang kecil dalam talian (tanpa akaun).",
           "items": [
             "Tiada akaun diperlukan untuk waktu solat, al-Quran, kiblat, zikir atau alat ibadah yang lain.",
             "Akaun hanya diperlukan untuk Komuniti (Beta) pilihan. Data Komuniti disimpan dalam talian pada pelayan kami, yang dihoskan oleh Supabase.",
-            "Semua yang lain yang anda simpan kekal pada peranti anda melainkan anda memilih untuk berkongsi.",
-            "Kempen Subuh adalah pilihan dan tidak memerlukan akaun. Jika anda menyertainya, ID ahli rawak, kod negara anda dan nama samaran disimpan di pelayan kami (lihat bahagian Subuh)."
+            "Rijal al-Fajr (kempen bangun untuk Subuh) juga pilihan dan tidak memerlukan akaun. Jika anda menyertainya, ID ahli rawak, negara anda dan rekod bangun anda disimpan pada pelayan kami. Lihat bahagian Rijal al-Fajr.",
+            "Semua yang lain yang anda simpan kekal pada peranti anda melainkan anda memilih untuk berkongsi."
           ]
         },
         {
@@ -470,6 +485,7 @@
           "items": [
             "Azan, peringatan solat, peringatan perancang harian dan peringatan peristiwa Islam ialah pemberitahuan setempat. Tiada pelayan pemberitahuan tolak digunakan.",
             "Pada Android, aplikasi mungkin meminta kebenaran untuk menjadualkan penggera tepat supaya azan berbunyi pada masanya.",
+            "Rijal al-Fajr: jika anda menghidupkan penggera bangun, bunyinya ialah penggera setempat yang dijadualkan pada peranti anda (tiada apa-apa tentangnya dihantar kepada kami). Pada Android, bunyi itu boleh dibuka di atas skrin kunci seperti skrin penggera atau panggilan, dan aplikasi mungkin meminta kebenaran untuk itu serta untuk menjadualkan penggera tepat. Anda boleh mematikan penggera dalam Rijal al-Fajr > Tetapan atau dalam tetapan peranti anda.",
             "Pemberitahuan adalah pilihan. Anda boleh mematikan pemberitahuan solat dalam Tetapan atau dalam tetapan peranti anda.",
             "Pemberitahuan blog juga setempat: aplikasi membaca masa catatan akan datang daripada blog dan menjadualkannya pada peranti anda. Anda boleh mematikannya dalam Tetapan."
           ]
@@ -492,15 +508,19 @@
         },
         {
           "id": "fajr",
-          "title": "Kempen Subuh (pilihan)",
-          "description": "Tab Subuh menetapkan penggera bangun untuk Subuh. Menyertai kempen bersama dan melihat bilangan negara dan dunia adalah pilihan; penggera berfungsi pada peranti anda tanpa menyertai.",
+          "title": "Rijal al-Fajr (bangun untuk Subuh)",
+          "description": "Pilihan. Penyertaan tidak memerlukan akaun, alamat e-mel atau log masuk.",
           "items": [
-            "Penggera bangun terdiri daripada pemberitahuan setempat pada peranti anda. Waktunya datang daripada waktu solat yang sedia ada pada telefon anda, dan tiada apa-apa dihantar kepada kami untuk penggera itu sendiri.",
-            "Jika anda menyertai, pelayan kami menyimpan ID ahli rawak (dipaparkan seperti RF1234567), kod rahsia yang dibuat semasa menyertai (hanya cincangannya disimpan; aplikasi menyimpan kod itu pada peranti anda), kod negara anda, nama samaran, beza zon waktu telefon anda, tarikh anda menyertai, dan bagi setiap hari sama ada anda menekan “Saya sudah bangun” dan bila. Jika anda membuat kod pemulihan pilihan, hanya cincangannya disimpan.",
-            "Untuk kempen Subuh kami tidak mengumpul nama, e-mel, nombor telefon, lokasi tepat, kenalan atau sebarang log masuk anda. Lokasi dan tetapan waktu solat anda kekal pada peranti anda.",
-            "Nama samaran dan negara anda boleh dilihat oleh orang lain dalam senarai kempen, dan negara anda menambah angka dunia. Anda boleh memilih untuk tidak muncul dalam senarai orang. Nama samaran disemak dan tidak boleh mengandungi pautan atau nombor telefon. Ahli yang dilaporkan oleh tiga orang disembunyikan daripada senarai.",
-            "Anda boleh memadam data Subuh anda sendiri dalam aplikasi: Subuh > Tetapan > Padam data Subuh saya (dipaparkan selepas 7 hari anda menyertai). Anda juga boleh memintanya melalui e-mel pada bila-bila masa; lihat halaman Padam akaun anda. Ahli yang tidak membuka aplikasi selama 90 hari dibuang secara automatik.",
-            "Pemadaman membuang rekod ahli anda, keputusan harian anda dan laporan tentang anda. Kami tidak menjual data ini, dan tiada iklan atau analitik di dalamnya. Keputusan dilaporkan sendiri."
+            "Rijal al-Fajr ialah kempen bangun untuk Subuh: anda menetapkan penggera yang lembut, mengetik “Saya sudah bangun”, dan melihat berapa ramai orang di negara anda dan di seluruh dunia bangun bersama anda. Anda boleh menggunakan seluruh aplikasi tanpa menyertainya.",
+            "Apabila anda menyertainya, aplikasi menghantar kepada pelayan kami (dihoskan oleh Supabase) negara yang anda pilih (dicadangkan daripada tetapan rantau telefon anda, bukan daripada GPS) dan beza zon waktu telefon anda. Pelayan membuat ID ahli rawak dan nama panggilan untuk anda (contohnya EarlyRiser482).",
+            "Aplikasi juga membuat kunci rahsia rawak. Kunci itu kekal dalam storan selamat telefon anda, dan pelayan hanya menyimpan cincangan sehalanya daripadanya; dengan itu pelayan tahu sesuatu permintaan datang daripada anda. Oleh kerana tiada log masuk, kunci ini ialah satu-satunya bukti anda, jadi ia dibuang daripada telefon anda apabila anda memadam data anda.",
+            "Setiap hari, pelayan merekodkan tarikh, sama ada anda bangun atau terlepas, masa anda mengetik “Saya sudah bangun” dan penggera yang ke berapa. Ia juga menyimpan bila anda menyertai, bila kali terakhir anda menukar negara atau nama panggilan, dan bila kali terakhir aplikasi memberitahu bahawa anda masih menggunakannya (paling kerap kira-kira setiap 12 jam semasa aplikasi dibuka).",
+            "Jika anda membuat kod pemulihan (pilihan), hanya cincangan sehalanya disimpan. Dengan kod itu dan ID ahli anda, anda boleh memulihkan kedudukan anda dan 60 hari terakhir pada telefon baharu.",
+            "Ini digunakan hanya untuk menjalankan kempen: mengira berapa ramai orang yang bangun hari ini di setiap negara dan di seluruh dunia, menunjukkan hari-hari anda sendiri, dan memulihkan kedudukan anda. Orang lain hanya melihat jumlah bagi setiap negara dan seluruh dunia. Nama panggilan dan ID ahli anda tidak dipaparkan kepada orang lain dalam versi aplikasi ini.",
+            "Tiada nama, alamat e-mel, nombor telefon, lokasi GPS, pengecam peranti atau ID pengiklanan dikumpul untuk Rijal al-Fajr. Seperti mana-mana perkhidmatan dalam talian, pelayan melihat alamat IP anda apabila telefon anda bersambung; ia tidak disimpan bersama rekod Fajr anda.",
+            "Tetapan penggera, nada dan hari-hari terkini anda turut disimpan pada telefon anda, dan penggera dijadualkan pada peranti anda. Waktu Subuh anda datang daripada ciri waktu solat, dan penggera tidak menghantar lokasi anda kepada pelayan Rijal al-Fajr.",
+            "Tiada iklan, tiada penjejakan dan tiada analitik pihak ketiga dalam Rijal al-Fajr. Kami tidak menjual, menyewakan atau berkongsi maklumat ini dengan sesiapa; penyedia pengehosan kami, Supabase, menyimpannya untuk kami.",
+            "Pemadaman: dalam Rijal al-Fajr, buka Tetapan dan ketik Padam data Subuh saya (ia muncul selepas 7 hari dalam kempen). Ini memadam rekod ahli, rekod harian dan kod pemulihan anda daripada pelayan kami serta-merta, dan membuang semua yang berkaitan dengan Rijal al-Fajr daripada telefon anda. Jika anda tidak membuka aplikasi selama 90 hari, pelayan memadam rekod anda secara automatik. Menyahpasang aplikasi sahaja tidak memadam rekod pada pelayan sebelum pembersihan 90 hari itu, jadi gunakan butang itu dahulu. Jika anda tidak dapat menggunakan butang itu, tulis kepada e-mel privasi di bawah dengan ID ahli anda (dalam Rijal al-Fajr > Tetapan) dan kami akan memadamnya."
           ]
         },
         {
@@ -591,6 +611,7 @@
           "items": [
             "Aplikasi menyambung ke perkhidmatan kandungan melalui sambungan HTTPS yang selamat.",
             "Data Komuniti dilindungi oleh peraturan akses dalam pangkalan data, dan kata laluan anda hanya disimpan dalam bentuk cincang oleh penyedia log masuk.",
+            "Rijal al-Fajr: pelayan hanya menyimpan cincangan sehala bagi kunci rahsia anda (kunci itu sendiri kekal dalam storan selamat telefon anda), dan jadual Fajr hanya boleh dibaca atau diubah melalui fungsi pelayan yang menyemak permintaan.",
             "Kunci skrin peranti anda ialah perlindungan terbaik untuk data yang disimpan pada peranti. Gunakan kata laluan yang kukuh dan unik untuk akaun anda."
           ]
         },
@@ -599,7 +620,7 @@
           "title": "Kanak-kanak",
           "description": "Aplikasi ini sesuai untuk semua peringkat umur.",
           "items": [
-            "Ciri ibadah tidak mengumpul maklumat peribadi daripada sesiapa, termasuk kanak-kanak.",
+            "Ciri ibadah tidak mengumpul maklumat peribadi daripada sesiapa, termasuk kanak-kanak. Rijal al-Fajr tidak meminta nama, alamat e-mel atau log masuk; ia hanya menyimpan ID ahli rawak, negara dan rekod bangun.",
             "Komuniti tidak ditujukan kepada kanak-kanak di bawah 13 tahun. Sila jangan buat akaun jika anda berumur di bawah 13 tahun. Jika kami mendapati sesuatu akaun milik kanak-kanak di bawah 13 tahun, kami memadamnya."
           ]
         },
@@ -612,7 +633,8 @@
             "Matikan pemberitahuan solat serta bunyi atau getaran kiblat dalam Tetapan.",
             "Gunakan aplikasi tanpa talian: teks al-Quran, doa dan audio yang dimuat turun berfungsi tanpa sambungan internet.",
             "Sunting profil anda, padam hantaran anda, dan sekat, bisukan atau laporkan orang dalam Komuniti.",
-            "Padam akaun Komuniti anda dalam aplikasi, atau minta kami melalui e-mel. Kosongkan data setempat dalam tetapan peranti anda, atau nyahpasang aplikasi."
+            "Padam akaun Komuniti anda dalam aplikasi, atau minta kami melalui e-mel. Kosongkan data setempat dalam tetapan peranti anda, atau nyahpasang aplikasi.",
+            "Tinggalkan Rijal al-Fajr pada bila-bila masa melalui Rijal al-Fajr > Tetapan > Padam data Subuh saya, atau matikan sahaja penggera bangun."
           ]
         },
         {
@@ -631,7 +653,7 @@
     "es": {
       "title": "Política de privacidad",
       "intro": "Muslim Flow funciona sin cuenta. Solo se necesita una cuenta para la Comunidad (Beta), que es opcional. Esta página explica en lenguaje sencillo qué usa la aplicación en tu dispositivo, qué envía por internet, qué guarda la Comunidad y qué opciones tienes.",
-      "updatedLabel": "Última actualización 2026-12-05",
+      "updatedLabel": "Última actualización 2026-12-06",
       "highlights": [
         {
           "title": "Cuenta solo para la Comunidad",
@@ -700,15 +722,19 @@
         },
         {
           "id": "fajr",
-          "title": "Campaña de Fajr (opcional)",
-          "description": "La pestaña Fajr configura una alarma para despertar a Fajr. Unirte a la campaña compartida y ver los recuentos por país y del mundo es opcional; la alarma funciona en tu dispositivo sin unirte.",
+          "title": "Fajr Men (wake-up for Fajr)",
+          "description": "Optional. Joining needs no account, e-mail address or sign-in.",
           "items": [
-            "La alarma está formada por notificaciones locales en tu dispositivo. Su hora sale de los horarios de oración que ya tiene tu teléfono, y no se nos envía nada por la alarma en sí.",
-            "Si te unes, nuestro servidor guarda un ID de miembro aleatorio (se muestra como RF1234567), un código secreto creado al unirte (solo se guarda su hash; la app guarda el código en tu dispositivo), tu código de país, un apodo, la diferencia horaria de tu teléfono, la fecha en que te uniste y, para cada día, si tocaste «Estoy despierto» y cuándo. Si creas el código de recuperación opcional, solo se guarda su hash.",
-            "Para la campaña de Fajr no recogemos tu nombre, correo electrónico, número de teléfono, ubicación exacta, contactos ni ningún inicio de sesión. Tu ubicación y los ajustes de horarios de oración se quedan en tu dispositivo.",
-            "Otras personas pueden ver tu apodo y tu país en las listas de la campaña, y tu país suma a las cifras del mundo. Puedes elegir no aparecer en la lista de personas. Los apodos se revisan y no pueden contener enlaces ni números de teléfono. Un miembro denunciado por tres personas se oculta de las listas.",
-            "Puedes borrar tus datos de Fajr tú mismo en la app: Fajr > Ajustes > Borrar mis datos de Fajr (se muestra a partir de 7 días después de unirte). También puedes pedirlo por correo en cualquier momento; consulta la página Eliminar tu cuenta. Los miembros que no abren la app durante 90 días se eliminan automáticamente.",
-            "Al borrar se eliminan tu registro de miembro, tus resultados diarios y las denuncias sobre ti. No vendemos estos datos y no hay anuncios ni analíticas en ellos. Los resultados los declaran los propios miembros."
+            "Fajr Men is a wake-up for Fajr campaign: you set a gentle alarm, tap “I’m awake”, and see how many people in your country and worldwide woke with you. You can use the whole app without joining.",
+            "When you join, the app sends to our server (hosted by Supabase) a country you choose (suggested from your phone’s region setting, not from GPS) and your phone’s time-zone offset. The server makes a random member ID and a nickname for you (for example EarlyRiser482).",
+            "The app also makes a random secret key. It stays in your phone’s secure storage, and the server keeps only a one-way hash of it, which is how the server knows a request comes from you. Because there is no sign-in, this key is your only proof, so it is removed from your phone when you delete your Fajr data.",
+            "Each day the server records the date, whether you woke or missed, the time you tapped “I’m awake” and which ring it was. It also keeps when you joined, when you last changed your country or nickname, and when the app last said you are still using it (at most about every 12 hours while the app is open).",
+            "If you create a recovery code (optional), only a one-way hash of it is kept. With the code and your member ID you can restore your place and the last 60 days on a new phone.",
+            "This is used only to run the campaign: to count how many people woke today in each country and worldwide, to show your own days, and to restore your place. Other people see only the totals per country and worldwide. Your nickname and member ID are not shown to other people in this version of the app.",
+            "No name, e-mail address, phone number, GPS location, device identifier or advertising ID is collected for Fajr Men. Like any online service, the server sees your IP address when your phone connects; it is not saved with your Fajr record.",
+            "Your alarm settings, tone and recent days are also kept on your phone, and the rings are scheduled on your device. Your Fajr time comes from the prayer-times feature, and the alarm does not send your location to the Fajr Men server.",
+            "No ads, no tracking and no third-party analytics in Fajr Men. We do not sell, rent or share this information with anyone; our hosting provider Supabase stores it for us.",
+            "Deleting: in Fajr Men open Settings and tap Delete my Fajr data (it appears after 7 days in the campaign). This deletes your member record, your daily records and your recovery code from our server at once, and removes everything about Fajr Men from your phone. If you do not open the app for 90 days, the server deletes your record by itself. Uninstalling the app alone does not delete the server record before that 90-day clean-up, so use the button first. If you cannot use the button, write to the privacy e-mail below with your member ID (in Fajr Men > Settings) and we will delete it."
           ]
         },
         {
@@ -839,7 +865,7 @@
     "fr": {
       "title": "Politique de confidentialité",
       "intro": "Muslim Flow fonctionne sans compte. Un compte n’est nécessaire que pour la Communauté (bêta), facultative. Cette page explique en termes simples ce que l’application utilise sur votre appareil, ce qu’elle envoie sur internet, ce que stocke la Communauté et les choix dont vous disposez.",
-      "updatedLabel": "Dernière mise à jour 2026-12-05",
+      "updatedLabel": "Dernière mise à jour 2026-12-06",
       "highlights": [
         {
           "title": "Compte uniquement pour la Communauté",
@@ -908,15 +934,19 @@
         },
         {
           "id": "fajr",
-          "title": "Campagne Fajr (facultative)",
-          "description": "L’onglet Fajr règle une alarme de réveil pour Fajr. Rejoindre la campagne commune et voir les chiffres par pays et dans le monde est facultatif ; l’alarme fonctionne sur votre appareil sans rejoindre.",
+          "title": "Fajr Men (wake-up for Fajr)",
+          "description": "Optional. Joining needs no account, e-mail address or sign-in.",
           "items": [
-            "L’alarme de réveil est composée de notifications locales sur votre appareil. Son heure vient des horaires de prière déjà présents sur votre téléphone, et rien ne nous est envoyé pour l’alarme elle-même.",
-            "Si vous rejoignez, notre serveur enregistre un identifiant de membre aléatoire (affiché comme RF1234567), un code secret créé à l’inscription (seule son empreinte est conservée ; l’app garde le code sur votre appareil), votre code pays, un pseudo, le décalage horaire de votre téléphone, la date d’inscription et, pour chaque jour, si vous avez touché « Je suis réveillé » et à quelle heure. Si vous créez le code de récupération facultatif, seule son empreinte est enregistrée.",
-            "Pour la campagne Fajr, nous ne collectons ni votre nom, ni votre e-mail, ni votre numéro de téléphone, ni votre position exacte, ni vos contacts, ni aucune connexion. Votre position et vos réglages d’horaires de prière restent sur votre appareil.",
-            "Votre pseudo et votre pays sont visibles par les autres dans les listes de la campagne, et votre pays compte dans les chiffres du monde. Vous pouvez choisir de ne pas apparaître dans la liste des personnes. Les pseudos sont contrôlés et ne peuvent pas contenir de liens ni de numéros de téléphone. Un membre signalé par trois personnes est masqué des listes.",
-            "Vous pouvez supprimer vous-même vos données Fajr dans l’app : Fajr > Réglages > Supprimer mes données Fajr (affiché 7 jours après l’inscription). Vous pouvez aussi nous le demander par e-mail à tout moment ; voir la page Supprimer votre compte. Les membres qui n’ouvrent pas l’app pendant 90 jours sont supprimés automatiquement.",
-            "La suppression efface votre fiche de membre, vos résultats quotidiens et les signalements vous concernant. Nous ne vendons pas ces données, et il n’y a ni publicité ni outil d’analyse. Les résultats sont déclarés par les membres eux-mêmes."
+            "Fajr Men is a wake-up for Fajr campaign: you set a gentle alarm, tap “I’m awake”, and see how many people in your country and worldwide woke with you. You can use the whole app without joining.",
+            "When you join, the app sends to our server (hosted by Supabase) a country you choose (suggested from your phone’s region setting, not from GPS) and your phone’s time-zone offset. The server makes a random member ID and a nickname for you (for example EarlyRiser482).",
+            "The app also makes a random secret key. It stays in your phone’s secure storage, and the server keeps only a one-way hash of it, which is how the server knows a request comes from you. Because there is no sign-in, this key is your only proof, so it is removed from your phone when you delete your Fajr data.",
+            "Each day the server records the date, whether you woke or missed, the time you tapped “I’m awake” and which ring it was. It also keeps when you joined, when you last changed your country or nickname, and when the app last said you are still using it (at most about every 12 hours while the app is open).",
+            "If you create a recovery code (optional), only a one-way hash of it is kept. With the code and your member ID you can restore your place and the last 60 days on a new phone.",
+            "This is used only to run the campaign: to count how many people woke today in each country and worldwide, to show your own days, and to restore your place. Other people see only the totals per country and worldwide. Your nickname and member ID are not shown to other people in this version of the app.",
+            "No name, e-mail address, phone number, GPS location, device identifier or advertising ID is collected for Fajr Men. Like any online service, the server sees your IP address when your phone connects; it is not saved with your Fajr record.",
+            "Your alarm settings, tone and recent days are also kept on your phone, and the rings are scheduled on your device. Your Fajr time comes from the prayer-times feature, and the alarm does not send your location to the Fajr Men server.",
+            "No ads, no tracking and no third-party analytics in Fajr Men. We do not sell, rent or share this information with anyone; our hosting provider Supabase stores it for us.",
+            "Deleting: in Fajr Men open Settings and tap Delete my Fajr data (it appears after 7 days in the campaign). This deletes your member record, your daily records and your recovery code from our server at once, and removes everything about Fajr Men from your phone. If you do not open the app for 90 days, the server deletes your record by itself. Uninstalling the app alone does not delete the server record before that 90-day clean-up, so use the button first. If you cannot use the button, write to the privacy e-mail below with your member ID (in Fajr Men > Settings) and we will delete it."
           ]
         },
         {
@@ -1047,7 +1077,7 @@
     "tr": {
       "title": "Gizlilik Politikası",
       "intro": "Muslim Flow hesap olmadan çalışır. Hesap yalnızca isteğe bağlı Topluluk (Beta) için gerekir. Bu sayfa, uygulamanın cihazınızda neyi kullandığını, internet üzerinden neyi gönderdiğini, Topluluğun neyi sakladığını ve sahip olduğunuz seçenekleri sade bir dille açıklar.",
-      "updatedLabel": "Son güncelleme 2026-12-05",
+      "updatedLabel": "Son güncelleme 2026-12-06",
       "highlights": [
         {
           "title": "Hesap yalnızca Topluluk için",
@@ -1116,15 +1146,19 @@
         },
         {
           "id": "fajr",
-          "title": "Fecir kampanyası (isteğe bağlı)",
-          "description": "Fecir sekmesi, sabah namazı için uyanma alarmı kurar. Ortak kampanyaya katılmak ve ülke ile dünya sayılarını görmek isteğe bağlıdır; alarm katılmadan da cihazınızda çalışır.",
+          "title": "Fajr Men (wake-up for Fajr)",
+          "description": "Optional. Joining needs no account, e-mail address or sign-in.",
           "items": [
-            "Uyanma alarmı, cihazınızdaki yerel bildirimlerden oluşur. Saati telefonunuzda zaten bulunan namaz vakitlerinden gelir ve alarmın kendisi için bize hiçbir şey gönderilmez.",
-            "Katılırsanız sunucumuz rastgele bir üye kimliği (RF1234567 gibi gösterilir), katılırken oluşturulan gizli bir kod (yalnızca özeti saklanır; uygulama kodu cihazınızda tutar), ülke kodunuzu, bir takma adı, telefonunuzun saat dilimi farkını, katılma tarihinizi ve her gün için “Uyandım” düğmesine dokunup dokunmadığınızı ve ne zaman dokunduğunuzu saklar. İsteğe bağlı kurtarma kodu oluşturursanız yalnızca özeti saklanır.",
-            "Fecir kampanyası için adınızı, e-posta adresinizi, telefon numaranızı, tam konumunuzu, kişilerinizi veya herhangi bir oturum açma bilgisini toplamayız. Konumunuz ve namaz vakti ayarlarınız cihazınızda kalır.",
-            "Takma adınız ve ülkeniz kampanya listelerinde başkaları tarafından görülebilir ve ülkeniz dünya sayılarına eklenir. Kişiler listesinde görünmemeyi seçebilirsiniz. Takma adlar denetlenir ve bağlantı veya telefon numarası içeremez. Üç kişi tarafından şikâyet edilen üye listelerden gizlenir.",
-            "Fecir verilerinizi uygulamadan kendiniz silebilirsiniz: Fecir > Ayarlar > Fecir verilerimi sil (katıldıktan 7 gün sonra görünür). İstediğiniz zaman e-postayla da isteyebilirsiniz; Hesabınızı silin sayfasına bakın. Uygulamayı 90 gün açmayan üyeler otomatik olarak silinir.",
-            "Silme işlemi üye kaydınızı, günlük sonuçlarınızı ve hakkınızdaki şikâyetleri kaldırır. Bu verileri satmayız; içinde reklam veya analiz yoktur. Sonuçlar üyelerin kendi beyanıdır."
+            "Fajr Men is a wake-up for Fajr campaign: you set a gentle alarm, tap “I’m awake”, and see how many people in your country and worldwide woke with you. You can use the whole app without joining.",
+            "When you join, the app sends to our server (hosted by Supabase) a country you choose (suggested from your phone’s region setting, not from GPS) and your phone’s time-zone offset. The server makes a random member ID and a nickname for you (for example EarlyRiser482).",
+            "The app also makes a random secret key. It stays in your phone’s secure storage, and the server keeps only a one-way hash of it, which is how the server knows a request comes from you. Because there is no sign-in, this key is your only proof, so it is removed from your phone when you delete your Fajr data.",
+            "Each day the server records the date, whether you woke or missed, the time you tapped “I’m awake” and which ring it was. It also keeps when you joined, when you last changed your country or nickname, and when the app last said you are still using it (at most about every 12 hours while the app is open).",
+            "If you create a recovery code (optional), only a one-way hash of it is kept. With the code and your member ID you can restore your place and the last 60 days on a new phone.",
+            "This is used only to run the campaign: to count how many people woke today in each country and worldwide, to show your own days, and to restore your place. Other people see only the totals per country and worldwide. Your nickname and member ID are not shown to other people in this version of the app.",
+            "No name, e-mail address, phone number, GPS location, device identifier or advertising ID is collected for Fajr Men. Like any online service, the server sees your IP address when your phone connects; it is not saved with your Fajr record.",
+            "Your alarm settings, tone and recent days are also kept on your phone, and the rings are scheduled on your device. Your Fajr time comes from the prayer-times feature, and the alarm does not send your location to the Fajr Men server.",
+            "No ads, no tracking and no third-party analytics in Fajr Men. We do not sell, rent or share this information with anyone; our hosting provider Supabase stores it for us.",
+            "Deleting: in Fajr Men open Settings and tap Delete my Fajr data (it appears after 7 days in the campaign). This deletes your member record, your daily records and your recovery code from our server at once, and removes everything about Fajr Men from your phone. If you do not open the app for 90 days, the server deletes your record by itself. Uninstalling the app alone does not delete the server record before that 90-day clean-up, so use the button first. If you cannot use the button, write to the privacy e-mail below with your member ID (in Fajr Men > Settings) and we will delete it."
           ]
         },
         {
@@ -1255,7 +1289,7 @@
     "id": {
       "title": "Kebijakan Privasi",
       "intro": "Muslim Flow berfungsi tanpa akun. Akun hanya diperlukan untuk Komunitas (Beta) yang bersifat opsional. Halaman ini menjelaskan dengan bahasa sederhana apa yang digunakan aplikasi di perangkat Anda, apa yang dikirim lewat internet, apa yang disimpan Komunitas, dan pilihan yang Anda miliki.",
-      "updatedLabel": "Terakhir diperbarui 2026-12-05",
+      "updatedLabel": "Terakhir diperbarui 2026-12-06",
       "highlights": [
         {
           "title": "Akun hanya untuk Komunitas",
@@ -1324,15 +1358,19 @@
         },
         {
           "id": "fajr",
-          "title": "Kampanye Subuh (opsional)",
-          "description": "Tab Subuh mengatur alarm bangun untuk Subuh. Bergabung dengan kampanye bersama dan melihat jumlah negara dan dunia bersifat opsional; alarm tetap berfungsi di perangkat Anda tanpa bergabung.",
+          "title": "Fajr Men (wake-up for Fajr)",
+          "description": "Optional. Joining needs no account, e-mail address or sign-in.",
           "items": [
-            "Alarm bangun terdiri dari notifikasi lokal di perangkat Anda. Waktunya berasal dari jadwal salat yang sudah ada di ponsel Anda, dan tidak ada yang dikirim kepada kami untuk alarm itu sendiri.",
-            "Jika Anda bergabung, server kami menyimpan ID anggota acak (ditampilkan seperti RF1234567), kode rahasia yang dibuat saat bergabung (hanya hash-nya yang disimpan; aplikasi menyimpan kodenya di perangkat Anda), kode negara Anda, nama panggilan, selisih zona waktu ponsel Anda, tanggal bergabung, dan untuk setiap hari apakah Anda menekan “Saya sudah bangun” dan kapan. Jika Anda membuat kode pemulihan opsional, hanya hash-nya yang disimpan.",
-            "Untuk kampanye Subuh kami tidak mengumpulkan nama, alamat e-mail, nomor telepon, lokasi tepat, kontak, atau login apa pun. Lokasi dan pengaturan jadwal salat Anda tetap di perangkat Anda.",
-            "Nama panggilan dan negara Anda dapat dilihat orang lain di daftar kampanye, dan negara Anda menambah angka dunia. Anda dapat memilih untuk tidak muncul di daftar orang. Nama panggilan diperiksa dan tidak boleh berisi tautan atau nomor telepon. Anggota yang dilaporkan oleh tiga orang disembunyikan dari daftar.",
-            "Anda dapat menghapus data Subuh sendiri di aplikasi: Subuh > Pengaturan > Hapus data Subuh saya (muncul 7 hari setelah Anda bergabung). Anda juga dapat memintanya lewat e-mail kapan saja; lihat halaman Hapus akun Anda. Anggota yang tidak membuka aplikasi selama 90 hari dihapus otomatis.",
-            "Penghapusan menghilangkan catatan anggota Anda, hasil harian Anda, dan laporan tentang Anda. Kami tidak menjual data ini, dan tidak ada iklan atau analitik di dalamnya. Hasil dilaporkan sendiri oleh anggota."
+            "Fajr Men is a wake-up for Fajr campaign: you set a gentle alarm, tap “I’m awake”, and see how many people in your country and worldwide woke with you. You can use the whole app without joining.",
+            "When you join, the app sends to our server (hosted by Supabase) a country you choose (suggested from your phone’s region setting, not from GPS) and your phone’s time-zone offset. The server makes a random member ID and a nickname for you (for example EarlyRiser482).",
+            "The app also makes a random secret key. It stays in your phone’s secure storage, and the server keeps only a one-way hash of it, which is how the server knows a request comes from you. Because there is no sign-in, this key is your only proof, so it is removed from your phone when you delete your Fajr data.",
+            "Each day the server records the date, whether you woke or missed, the time you tapped “I’m awake” and which ring it was. It also keeps when you joined, when you last changed your country or nickname, and when the app last said you are still using it (at most about every 12 hours while the app is open).",
+            "If you create a recovery code (optional), only a one-way hash of it is kept. With the code and your member ID you can restore your place and the last 60 days on a new phone.",
+            "This is used only to run the campaign: to count how many people woke today in each country and worldwide, to show your own days, and to restore your place. Other people see only the totals per country and worldwide. Your nickname and member ID are not shown to other people in this version of the app.",
+            "No name, e-mail address, phone number, GPS location, device identifier or advertising ID is collected for Fajr Men. Like any online service, the server sees your IP address when your phone connects; it is not saved with your Fajr record.",
+            "Your alarm settings, tone and recent days are also kept on your phone, and the rings are scheduled on your device. Your Fajr time comes from the prayer-times feature, and the alarm does not send your location to the Fajr Men server.",
+            "No ads, no tracking and no third-party analytics in Fajr Men. We do not sell, rent or share this information with anyone; our hosting provider Supabase stores it for us.",
+            "Deleting: in Fajr Men open Settings and tap Delete my Fajr data (it appears after 7 days in the campaign). This deletes your member record, your daily records and your recovery code from our server at once, and removes everything about Fajr Men from your phone. If you do not open the app for 90 days, the server deletes your record by itself. Uninstalling the app alone does not delete the server record before that 90-day clean-up, so use the button first. If you cannot use the button, write to the privacy e-mail below with your member ID (in Fajr Men > Settings) and we will delete it."
           ]
         },
         {
@@ -1463,7 +1501,7 @@
     "ur": {
       "title": "رازداری کی پالیسی",
       "intro": "Muslim Flow بغیر اکاؤنٹ کے کام کرتی ہے۔ اکاؤنٹ صرف اختیاری کمیونٹی (بیٹا) کے لیے درکار ہے۔ یہ صفحہ سادہ زبان میں بتاتا ہے کہ ایپ آپ کے آلے پر کیا استعمال کرتی ہے، انٹرنیٹ پر کیا بھیجتی ہے، کمیونٹی کیا محفوظ کرتی ہے اور آپ کے پاس کیا اختیارات ہیں۔",
-      "updatedLabel": "آخری بار اپ ڈیٹ 2026-12-05",
+      "updatedLabel": "آخری بار اپ ڈیٹ 2026-12-06",
       "highlights": [
         {
           "title": "اکاؤنٹ صرف کمیونٹی کے لیے",
@@ -1532,15 +1570,19 @@
         },
         {
           "id": "fajr",
-          "title": "فجر مہم (اختیاری)",
-          "description": "فجر ٹیب فجر کے لیے جاگنے کا الارم لگاتا ہے۔ مشترکہ مہم میں شامل ہونا اور ملک اور دنیا کی گنتی دیکھنا اختیاری ہے؛ شامل ہوئے بغیر بھی الارم آپ کے آلے پر چلتا ہے۔",
+          "title": "Fajr Men (wake-up for Fajr)",
+          "description": "Optional. Joining needs no account, e-mail address or sign-in.",
           "items": [
-            "جاگنے کا الارم آپ کے آلے کی مقامی اطلاعات سے بنتا ہے۔ اس کا وقت آپ کے فون میں پہلے سے موجود نماز کے اوقات سے آتا ہے، اور الارم کے لیے ہمیں کچھ نہیں بھیجا جاتا۔",
-            "اگر آپ شامل ہوں تو ہمارا سرور ایک بے ترتیب ممبر آئی ڈی (RF1234567 کی طرح دکھائی دیتی ہے)، شمولیت کے وقت بنایا گیا ایک خفیہ کوڈ (صرف اس کا ہیش محفوظ ہوتا ہے؛ ایپ کوڈ آپ کے آلے پر رکھتی ہے)، آپ کا ملک کوڈ، ایک عرفی نام، آپ کے فون کے ٹائم زون کا فرق، شمولیت کی تاریخ، اور ہر دن کے لیے یہ محفوظ کرتا ہے کہ آپ نے «میں جاگ گیا» دبایا یا نہیں اور کب۔ اگر آپ اختیاری ریکوری کوڈ بنائیں تو صرف اس کا ہیش محفوظ ہوتا ہے۔",
-            "فجر مہم کے لیے ہم آپ کا نام، ای میل، فون نمبر، درست مقام، رابطے یا کوئی سائن اِن جمع نہیں کرتے۔ آپ کا مقام اور نماز کے اوقات کی ترتیبات آپ کے آلے پر رہتی ہیں۔",
-            "آپ کا عرفی نام اور ملک مہم کی فہرستوں میں دوسرے لوگ دیکھ سکتے ہیں، اور آپ کا ملک دنیا کے اعداد میں شمار ہوتا ہے۔ آپ لوگوں کی فہرست میں نظر نہ آنے کا انتخاب کر سکتے ہیں۔ عرفی ناموں کی جانچ ہوتی ہے اور ان میں لنک یا فون نمبر نہیں ہو سکتے۔ جس ممبر کی تین افراد شکایت کریں وہ فہرستوں سے چھپا دیا جاتا ہے۔",
-            "آپ اپنا فجر ڈیٹا خود ایپ میں حذف کر سکتے ہیں: فجر > سیٹنگز > میرا فجر ڈیٹا حذف کریں (شمولیت کے 7 دن بعد نظر آتا ہے)۔ آپ کسی بھی وقت ای میل کے ذریعے بھی کہہ سکتے ہیں؛ اکاؤنٹ حذف کریں والا صفحہ دیکھیں۔ جو ممبر 90 دن تک ایپ نہ کھولے وہ خود بخود ہٹا دیا جاتا ہے۔",
-            "حذف کرنے سے آپ کا ممبر ریکارڈ، آپ کے روزانہ نتائج اور آپ کے بارے میں شکایات ہٹ جاتی ہیں۔ ہم یہ ڈیٹا فروخت نہیں کرتے، اور اس میں اشتہارات یا تجزیات نہیں ہیں۔ نتائج ممبر خود بتاتے ہیں۔"
+            "Fajr Men is a wake-up for Fajr campaign: you set a gentle alarm, tap “I’m awake”, and see how many people in your country and worldwide woke with you. You can use the whole app without joining.",
+            "When you join, the app sends to our server (hosted by Supabase) a country you choose (suggested from your phone’s region setting, not from GPS) and your phone’s time-zone offset. The server makes a random member ID and a nickname for you (for example EarlyRiser482).",
+            "The app also makes a random secret key. It stays in your phone’s secure storage, and the server keeps only a one-way hash of it, which is how the server knows a request comes from you. Because there is no sign-in, this key is your only proof, so it is removed from your phone when you delete your Fajr data.",
+            "Each day the server records the date, whether you woke or missed, the time you tapped “I’m awake” and which ring it was. It also keeps when you joined, when you last changed your country or nickname, and when the app last said you are still using it (at most about every 12 hours while the app is open).",
+            "If you create a recovery code (optional), only a one-way hash of it is kept. With the code and your member ID you can restore your place and the last 60 days on a new phone.",
+            "This is used only to run the campaign: to count how many people woke today in each country and worldwide, to show your own days, and to restore your place. Other people see only the totals per country and worldwide. Your nickname and member ID are not shown to other people in this version of the app.",
+            "No name, e-mail address, phone number, GPS location, device identifier or advertising ID is collected for Fajr Men. Like any online service, the server sees your IP address when your phone connects; it is not saved with your Fajr record.",
+            "Your alarm settings, tone and recent days are also kept on your phone, and the rings are scheduled on your device. Your Fajr time comes from the prayer-times feature, and the alarm does not send your location to the Fajr Men server.",
+            "No ads, no tracking and no third-party analytics in Fajr Men. We do not sell, rent or share this information with anyone; our hosting provider Supabase stores it for us.",
+            "Deleting: in Fajr Men open Settings and tap Delete my Fajr data (it appears after 7 days in the campaign). This deletes your member record, your daily records and your recovery code from our server at once, and removes everything about Fajr Men from your phone. If you do not open the app for 90 days, the server deletes your record by itself. Uninstalling the app alone does not delete the server record before that 90-day clean-up, so use the button first. If you cannot use the button, write to the privacy e-mail below with your member ID (in Fajr Men > Settings) and we will delete it."
           ]
         },
         {
