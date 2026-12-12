@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-12",
   "appName": "Muslim Flow",
   "supportEmail": "muslimsites.contact@gmail.com",
   "developerName": "Mahmoud Kamal",
   "languages": {
     "en": {
-      "title": "Delete your account",
-      "intro": "This page explains how to delete your Muslim Flow account and the data linked to it. A Muslim Flow account is needed only for the optional Community (Beta). Prayer times, Quran, planner and other worship features need no account. Joining the optional Fajr campaign also creates a random member ID that you can delete here.",
-      "updatedLabel": "Last updated 2026-12-05",
+      "title": "Delete your data",
+      "intro": "Muslim Flow has no user accounts. The only data we keep online is the optional Fajr Men member record. This page explains how to delete it. Prayer times, Quran, planner and other worship features keep their data only on your device.",
+      "updatedLabel": "Last updated 2026-12-12",
       "developerLabel": "Developer",
       "sections": [
         {
           "id": "inApp",
-          "title": "Delete your account in the app",
+          "title": "Delete your Fajr Men data in the app",
           "description": "Use this if you can open the app.",
           "items": [
-            "Open Muslim Flow and sign in to the Community.",
-            "Go to Community > Menu > Settings > Delete account.",
-            "Confirm when asked."
+            "Open Muslim Flow and go to Fajr Men.",
+            "Open Settings and tap “Delete my Fajr data”.",
+            "Confirm when asked. The data is deleted from our server at once."
           ]
         },
         {
@@ -25,47 +25,30 @@
           "title": "If you cannot open the app",
           "description": "Ask us by e-mail.",
           "items": [
-            "Send an e-mail to muslimsites.contact@gmail.com from the e-mail address of your account.",
-            "Use the subject “Delete my Muslim Flow account”.",
-            "We delete the account within 30 days."
-          ]
-        },
-        {
-          "id": "fajr",
-          "title": "Delete your Fajr campaign data",
-          "description": "The Fajr campaign needs no account. Joining it creates a random member ID (like RF1234567) with a nickname and a country code. You can delete all of it.",
-          "items": [
-            "In the app: open Fajr > Settings > Delete my Fajr data and confirm. This option is shown from 7 days after you join.",
-            "By e-mail, at any time: write to muslimsites.contact@gmail.com with the subject “Delete my Fajr data” and your member ID (shown in the app), or your nickname and country. We delete it within 30 days.",
-            "What is deleted: your member record (member ID, nickname, country, time-zone offset, recovery code), your daily results and reports about you.",
-            "If you do not open the app for 90 days, your Fajr data is deleted automatically.",
-            "The alarm settings and Fajr history kept on your phone stay on your device; uninstalling the app or clearing its storage removes them."
+            "Send an e-mail to muslimsites.contact@gmail.com with your member ID (shown in Fajr Men > Settings).",
+            "Use the subject “Delete my Muslim Flow data”.",
+            "We delete the data within 30 days."
           ]
         },
         {
           "id": "deleted",
           "title": "What is deleted",
-          "description": "These are removed when your account is deleted.",
+          "description": "These are removed when you delete your Fajr data.",
           "items": [
-            "Your sign-in",
-            "Your profile",
-            "Your posts and comments",
-            "Your likes and follows",
-            "Your saved posts",
-            "Your viewed-posts history",
-            "Your blocks and mutes",
-            "Your notifications",
-            "The pictures, videos and voice files you uploaded"
+            "Your member record (random member ID, nickname, country and time-zone offset)",
+            "Your daily wake-up records",
+            "Your recovery code (only its one-way hash is stored)",
+            "The secret key and all Fajr Men settings on your phone"
           ]
         },
         {
           "id": "kept",
-          "title": "What may be kept",
-          "description": "Some records may be kept when needed to keep the Community safe.",
+          "title": "Automatic deletion and other data",
+          "description": "Nothing is kept for you after deletion.",
           "items": [
-            "Reports and moderator action records.",
-            "The e-mail address of an account that was suspended for breaking the rules, so it cannot sign up again.",
-            "A private, short-lived abuse log. It is kept for a few days only."
+            "If you do not open the app for 90 days, the server deletes your Fajr Men record by itself.",
+            "Uninstalling the app alone does not delete the server record before that 90-day clean-up, so use the button first.",
+            "Problem reports and ideas you sent are not linked to you; write to us and we will delete one on request."
           ]
         },
         {
@@ -79,22 +62,22 @@
         }
       ],
       "contactTitle": "Need help?",
-      "contactDescription": "Write to us if you have a question about deleting your account."
+      "contactDescription": "Write to us if you have a question about deleting your data."
     },
     "ar": {
-      "title": "حذف حسابك",
-      "intro": "تشرح هذه الصفحة كيف تحذف حسابك في Muslim Flow والبيانات المرتبطة به. لا يلزم حساب في Muslim Flow إلا للمجتمع الاختياري (بيتا). أما أوقات الصلاة والقرآن والمخطط وبقية ميزات العبادة فلا تحتاج إلى حساب. الانضمام إلى حملة الفجر الاختيارية ينشئ أيضًا معرّف عضو عشوائيًا يمكنك حذفه من هنا.",
-      "updatedLabel": "آخر تحديث 2026-12-05",
+      "title": "حذف بياناتك",
+      "intro": "لا يوجد في Muslim Flow حسابات مستخدمين. والبيانات الوحيدة التي نحتفظ بها عبر الإنترنت هي سجل عضوية «رجال الفجر» الاختياري. تشرح هذه الصفحة كيف تحذفه. أما أوقات الصلاة والقرآن والمخطط وبقية ميزات العبادة فتبقى بياناتها على جهازك فقط.",
+      "updatedLabel": "آخر تحديث 2026-12-12",
       "developerLabel": "المطوّر",
       "sections": [
         {
           "id": "inApp",
-          "title": "حذف الحساب من التطبيق",
+          "title": "حذف بيانات «رجال الفجر» من التطبيق",
           "description": "استخدم هذه الطريقة إن كان بإمكانك فتح التطبيق.",
           "items": [
-            "افتح Muslim Flow وسجّل الدخول إلى المجتمع.",
-            "انتقل إلى المجتمع > القائمة > الإعدادات > حذف الحساب.",
-            "أكّد عند الطلب."
+            "افتح Muslim Flow وانتقل إلى «رجال الفجر».",
+            "افتح الإعدادات واضغط «حذف بياناتي».",
+            "أكّد عند الطلب. تُحذف البيانات من خادمنا فورًا."
           ]
         },
         {
@@ -102,76 +85,59 @@
           "title": "إذا تعذّر عليك فتح التطبيق",
           "description": "اطلب الحذف عبر البريد الإلكتروني.",
           "items": [
-            "أرسل رسالة إلى muslimsites.contact@gmail.com من عنوان البريد الإلكتروني المرتبط بحسابك.",
-            "اكتب في عنوان الرسالة: “Delete my Muslim Flow account”.",
-            "نحذف الحساب خلال 30 يوماً."
-          ]
-        },
-        {
-          "id": "fajr",
-          "title": "حذف بيانات حملة الفجر",
-          "description": "حملة الفجر لا تحتاج إلى حساب. الانضمام إليها ينشئ معرّف عضو عشوائيًا (مثل RF1234567) مع اسم مستعار ورمز بلد. ويمكنك حذفها كلها.",
-          "items": [
-            "من التطبيق: افتح الفجر > الإعدادات > حذف بياناتي وأكّد. يظهر هذا الخيار بعد 7 أيام من انضمامك.",
-            "بالبريد الإلكتروني في أي وقت: اكتب إلى muslimsites.contact@gmail.com بعنوان «Delete my Fajr data» مع معرّف العضو (ظاهر في التطبيق) أو اسمك المستعار وبلدك. نحذفها خلال 30 يومًا.",
-            "ما يُحذف: سجلّ عضويتك (معرّف العضو والاسم المستعار والبلد وفرق التوقيت ورمز الاستعادة) ونتائجك اليومية والبلاغات المتعلقة بك.",
-            "إذا لم تفتح التطبيق 90 يومًا تُحذف بيانات الفجر تلقائيًا.",
-            "إعدادات المنبّه وسجلّ الفجر المحفوظان على هاتفك يبقيان على جهازك؛ ويزيلهما حذف التطبيق أو مسح بياناته."
+            "أرسل رسالة إلى muslimsites.contact@gmail.com مع رقم عضويتك (يظهر في «رجال الفجر» > الإعدادات).",
+            "اكتب في عنوان الرسالة: “Delete my Muslim Flow data”.",
+            "نحذف البيانات خلال 30 يومًا."
           ]
         },
         {
           "id": "deleted",
           "title": "ما الذي يُحذف",
-          "description": "تُزال هذه البيانات عند حذف حسابك.",
+          "description": "تُزال هذه البيانات عند حذف بيانات الفجر.",
           "items": [
-            "بيانات تسجيل الدخول",
-            "ملفك الشخصي",
-            "منشوراتك وتعليقاتك",
-            "إعجاباتك ومتابعاتك",
-            "المنشورات التي حفظتها",
-            "سجل المنشورات التي شاهدتها",
-            "قوائم الحظر والكتم",
-            "إشعاراتك",
-            "الصور ومقاطع الفيديو والملفات الصوتية التي رفعتها"
+            "سجل عضويتك (رقم العضوية العشوائي واللقب والبلد وفرق التوقيت)",
+            "سجلات استيقاظك اليومية",
+            "رمز الاستعادة (لا يُحفظ منه إلا بصمة أحادية الاتجاه)",
+            "المفتاح السري وكل إعدادات «رجال الفجر» على هاتفك"
           ]
         },
         {
           "id": "kept",
-          "title": "ما قد يُحتفظ به",
-          "description": "قد نحتفظ ببعض السجلات عند الحاجة لحماية المجتمع.",
+          "title": "الحذف التلقائي وبيانات أخرى",
+          "description": "لا يبقى شيء يخصك بعد الحذف.",
           "items": [
-            "البلاغات وسجلات إجراءات المشرفين.",
-            "البريد الإلكتروني لحساب عُلّق بسبب مخالفة القواعد، حتى لا يستطيع التسجيل من جديد.",
-            "سجل خاص قصير الأمد لإساءة الاستخدام، يُحفظ لبضعة أيام فقط."
+            "إذا لم تفتح التطبيق مدة 90 يومًا يحذف الخادم سجلك في «رجال الفجر» تلقائيًا.",
+            "حذف التطبيق وحده لا يحذف السجل من الخادم قبل هذا التنظيف الذي يجري بعد 90 يومًا، فاستخدم الزر أولًا.",
+            "بلاغات المشكلات والأفكار التي أرسلتها غير مرتبطة بك؛ راسلنا وسنحذف أيًّا منها عند الطلب."
           ]
         },
         {
           "id": "device",
-          "title": "بيانات تبقى على جهازك فقط",
+          "title": "بيانات مخزنة على جهازك فقط",
           "description": "لا نحتفظ بهذه البيانات.",
           "items": [
-            "أوقات الصلاة والقرآن والمخطط وبقية بيانات العبادة تُخزَّن على جهازك فقط، وليس لدينا.",
-            "يؤدي حذف التطبيق أو مسح بياناته إلى إزالتها."
+            "بيانات الصلاة والقرآن والمخطط وبقية العبادة مخزنة على جهازك فقط وليست لدينا.",
+            "حذف التطبيق أو مسح بياناته يزيلها."
           ]
         }
       ],
-      "contactTitle": "هل تحتاج إلى مساعدة؟",
-      "contactDescription": "راسلنا إذا كان لديك سؤال عن حذف حسابك."
+      "contactTitle": "تحتاج إلى مساعدة؟",
+      "contactDescription": "راسلنا إن كان لديك سؤال عن حذف بياناتك."
     },
     "ms": {
-      "title": "Padam akaun anda",
-      "intro": "Halaman ini menerangkan cara memadam akaun Muslim Flow anda dan data yang dipautkan kepadanya. Akaun Muslim Flow hanya diperlukan untuk Komuniti (Beta) pilihan. Waktu solat, al-Quran, perancang dan ciri ibadah yang lain tidak memerlukan akaun. Menyertai kempen Subuh pilihan juga mencipta ID ahli rawak yang boleh anda padam di sini.",
-      "updatedLabel": "Dikemas kini terakhir 2026-12-05",
+      "title": "Padam data anda",
+      "intro": "Muslim Flow tidak mempunyai akaun pengguna. Satu-satunya data yang kami simpan dalam talian ialah rekod ahli Rijal al-Fajr yang bersifat pilihan. Halaman ini menerangkan cara memadamnya. Waktu solat, Al-Quran, perancang dan ciri ibadah lain menyimpan datanya pada peranti anda sahaja.",
+      "updatedLabel": "Dikemas kini terakhir 2026-12-12",
       "developerLabel": "Pembangun",
       "sections": [
         {
           "id": "inApp",
-          "title": "Padam akaun anda dalam aplikasi",
-          "description": "Gunakan cara ini jika anda boleh membuka aplikasi.",
+          "title": "Padam data Rijal al-Fajr dalam aplikasi",
+          "description": "Gunakan ini jika anda boleh membuka aplikasi.",
           "items": [
-            "Buka Muslim Flow dan log masuk ke Komuniti.",
-            "Pergi ke Komuniti > Menu > Tetapan > Padam akaun.",
-            "Sahkan apabila diminta."
+            "Buka Muslim Flow dan pergi ke Rijal al-Fajr.",
+            "Buka Tetapan dan ketik “Padam data Subuh saya”.",
+            "Sahkan apabila diminta. Data dipadam daripada pelayan kami serta-merta."
           ]
         },
         {
@@ -179,47 +145,30 @@
           "title": "Jika anda tidak dapat membuka aplikasi",
           "description": "Minta kami melalui e-mel.",
           "items": [
-            "Hantar e-mel ke muslimsites.contact@gmail.com daripada alamat e-mel akaun anda.",
-            "Gunakan subjek “Delete my Muslim Flow account”.",
-            "Kami memadam akaun itu dalam tempoh 30 hari."
-          ]
-        },
-        {
-          "id": "fajr",
-          "title": "Padam data kempen Subuh anda",
-          "description": "Kempen Subuh tidak memerlukan akaun. Menyertainya mencipta ID ahli rawak (seperti RF1234567) dengan nama samaran dan kod negara. Anda boleh memadam kesemuanya.",
-          "items": [
-            "Dalam aplikasi: buka Subuh > Tetapan > Padam data Subuh saya dan sahkan. Pilihan ini dipaparkan selepas 7 hari anda menyertai.",
-            "Melalui e-mel, pada bila-bila masa: tulis kepada muslimsites.contact@gmail.com dengan subjek “Delete my Fajr data” dan ID ahli anda (dipaparkan dalam aplikasi), atau nama samaran dan negara anda. Kami memadamnya dalam masa 30 hari.",
-            "Apa yang dipadam: rekod ahli anda (ID ahli, nama samaran, negara, beza zon waktu, kod pemulihan), keputusan harian anda dan laporan tentang anda.",
-            "Jika anda tidak membuka aplikasi selama 90 hari, data Subuh anda dipadam secara automatik.",
-            "Tetapan penggera dan sejarah Subuh yang disimpan pada telefon anda kekal pada peranti anda; menyahpasang aplikasi atau mengosongkan storannya membuangnya."
+            "Hantar e-mel ke muslimsites.contact@gmail.com bersama ID ahli anda (dipaparkan dalam Rijal al-Fajr > Tetapan).",
+            "Gunakan subjek “Delete my Muslim Flow data”.",
+            "Kami memadam data dalam masa 30 hari."
           ]
         },
         {
           "id": "deleted",
           "title": "Apa yang dipadam",
-          "description": "Perkara ini dibuang apabila akaun anda dipadam.",
+          "description": "Ini dibuang apabila anda memadam data Subuh anda.",
           "items": [
-            "Log masuk anda",
-            "Profil anda",
-            "Hantaran dan komen anda",
-            "Suka dan ikutan anda",
-            "Hantaran tersimpan anda",
-            "Sejarah hantaran yang telah anda lihat",
-            "Sekatan dan bisu anda",
-            "Pemberitahuan anda",
-            "Gambar, video dan fail suara yang anda muat naik"
+            "Rekod ahli anda (ID ahli rawak, nama panggilan, negara dan beza zon waktu)",
+            "Rekod bangun harian anda",
+            "Kod pemulihan anda (hanya cincangan sehalanya disimpan)",
+            "Kunci rahsia dan semua tetapan Rijal al-Fajr pada telefon anda"
           ]
         },
         {
           "id": "kept",
-          "title": "Apa yang mungkin disimpan",
-          "description": "Sesetengah rekod mungkin disimpan apabila perlu untuk memastikan Komuniti selamat.",
+          "title": "Pemadaman automatik dan data lain",
+          "description": "Tiada apa-apa disimpan untuk anda selepas pemadaman.",
           "items": [
-            "Laporan dan rekod tindakan moderator.",
-            "Alamat e-mel akaun yang digantung kerana melanggar peraturan, supaya ia tidak boleh mendaftar semula.",
-            "Log penyalahgunaan peribadi yang bersifat jangka pendek. Ia disimpan beberapa hari sahaja."
+            "Jika anda tidak membuka aplikasi selama 90 hari, pelayan memadam rekod Rijal al-Fajr anda secara automatik.",
+            "Menyahpasang aplikasi sahaja tidak memadam rekod pada pelayan sebelum pembersihan 90 hari itu, jadi gunakan butang itu dahulu.",
+            "Laporan masalah dan idea yang anda hantar tidak dipautkan kepada anda; tulis kepada kami dan kami akan memadam satu jika diminta."
           ]
         },
         {
@@ -227,182 +176,148 @@
           "title": "Data yang disimpan pada peranti anda sahaja",
           "description": "Kami tidak menyimpan data ini.",
           "items": [
-            "Waktu solat, al-Quran, perancang dan data ibadah yang lain disimpan pada peranti anda sahaja, bukan oleh kami.",
-            "Menyahpasang aplikasi atau mengosongkan storannya akan memadamkannya."
+            "Data waktu solat, Al-Quran, perancang dan ibadah lain disimpan pada peranti anda sahaja, bukan oleh kami.",
+            "Menyahpasang aplikasi atau mengosongkan storannya membuangnya."
           ]
         }
       ],
       "contactTitle": "Perlukan bantuan?",
-      "contactDescription": "Tulis kepada kami jika anda ada soalan tentang memadam akaun anda."
+      "contactDescription": "Tulis kepada kami jika anda ada soalan tentang memadam data anda."
     },
     "es": {
-      "title": "Eliminar tu cuenta",
-      "intro": "Esta página explica cómo eliminar tu cuenta de Muslim Flow y los datos vinculados a ella. La cuenta de Muslim Flow solo hace falta para la Comunidad (Beta), que es opcional. Los horarios de oración, el Corán, el planificador y las demás funciones de adoración no necesitan cuenta. Unirte a la campaña de Fajr opcional también crea un ID de miembro aleatorio que puedes borrar aquí.",
-      "updatedLabel": "Última actualización 2026-12-05",
+      "title": "Eliminar tus datos",
+      "intro": "Muslim Flow no tiene cuentas de usuario. Los únicos datos que conservamos en línea son el registro de miembro opcional de Rijal al-Fajr. Esta página explica cómo eliminarlo. Los horarios de oración, el Corán, el planificador y las demás funciones de adoración guardan sus datos solo en tu dispositivo.",
+      "updatedLabel": "Última actualización 2026-12-12",
       "developerLabel": "Desarrollador",
       "sections": [
         {
           "id": "inApp",
-          "title": "Elimina tu cuenta en la aplicación",
-          "description": "Usa esta opción si puedes abrir la aplicación.",
+          "title": "Elimina tus datos de Rijal al-Fajr en la app",
+          "description": "Úsalo si puedes abrir la app.",
           "items": [
-            "Abre Muslim Flow e inicia sesión en la Comunidad.",
-            "Ve a Comunidad > Menú > Ajustes > Eliminar cuenta.",
-            "Confirma cuando se te pida."
+            "Abre Muslim Flow y ve a Rijal al-Fajr.",
+            "Abre Ajustes y toca “Eliminar mis datos de Fajr”.",
+            "Confirma cuando se te pida. Los datos se eliminan de nuestro servidor al instante."
           ]
         },
         {
           "id": "email",
-          "title": "Si no puedes abrir la aplicación",
-          "description": "Pídenoslo por correo electrónico.",
+          "title": "Si no puedes abrir la app",
+          "description": "Pídenoslo por correo.",
           "items": [
-            "Envía un correo a muslimsites.contact@gmail.com desde la dirección de correo electrónico de tu cuenta.",
-            "Usa el asunto “Delete my Muslim Flow account”.",
-            "Eliminamos la cuenta en un plazo de 30 días."
-          ]
-        },
-        {
-          "id": "fajr",
-          "title": "Elimina los datos de tu campaña de Fajr",
-          "description": "La campaña de Fajr no necesita cuenta. Unirte crea un ID de miembro aleatorio (como RF1234567) con un apodo y un código de país. Puedes borrarlo todo.",
-          "items": [
-            "En la app: abre Fajr > Ajustes > Borrar mis datos de Fajr y confirma. Esta opción se muestra a partir de 7 días después de unirte.",
-            "Por correo, en cualquier momento: escribe a muslimsites.contact@gmail.com con el asunto «Delete my Fajr data» y tu ID de miembro (se muestra en la app), o tu apodo y país. Lo borramos en un plazo de 30 días.",
-            "Qué se borra: tu registro de miembro (ID, apodo, país, diferencia horaria, código de recuperación), tus resultados diarios y las denuncias sobre ti.",
-            "Si no abres la app durante 90 días, tus datos de Fajr se borran automáticamente.",
-            "Los ajustes de la alarma y el historial de Fajr guardados en tu teléfono se quedan en tu dispositivo; desinstalar la app o borrar su almacenamiento los elimina."
+            "Envía un correo a muslimsites.contact@gmail.com con tu ID de miembro (se muestra en Rijal al-Fajr > Ajustes).",
+            "Usa el asunto “Delete my Muslim Flow data”.",
+            "Eliminamos los datos en un plazo de 30 días."
           ]
         },
         {
           "id": "deleted",
           "title": "Qué se elimina",
-          "description": "Esto se elimina cuando se borra tu cuenta.",
+          "description": "Esto se elimina cuando borras tus datos de Fajr.",
           "items": [
-            "Tu inicio de sesión",
-            "Tu perfil",
-            "Tus publicaciones y comentarios",
-            "Tus me gusta y seguimientos",
-            "Tus publicaciones guardadas",
-            "Tu historial de publicaciones vistas",
-            "Tus bloqueos y silenciamientos",
-            "Tus notificaciones",
-            "Las imágenes, vídeos y archivos de voz que subiste"
+            "Tu registro de miembro (ID de miembro aleatorio, apodo, país y desfase horario)",
+            "Tus registros diarios de despertar",
+            "Tu código de recuperación (solo se guarda su hash unidireccional)",
+            "La clave secreta y todos los ajustes de Rijal al-Fajr en tu teléfono"
           ]
         },
         {
           "id": "kept",
-          "title": "Qué puede conservarse",
-          "description": "Algunos registros pueden conservarse cuando es necesario para mantener segura la Comunidad.",
+          "title": "Eliminación automática y otros datos",
+          "description": "Después de eliminar, no se conserva nada tuyo.",
           "items": [
-            "Informes y registros de acciones de los moderadores.",
-            "El correo electrónico de una cuenta suspendida por incumplir las normas, para que no pueda volver a registrarse.",
-            "Un registro privado de abusos de corta duración. Se conserva solo unos días."
+            "Si no abres la app durante 90 días, el servidor elimina por sí mismo tu registro de Rijal al-Fajr.",
+            "Desinstalar la app por sí solo no elimina el registro del servidor antes de esa limpieza de 90 días, así que usa antes el botón.",
+            "Los informes de problemas e ideas que enviaste no están vinculados a ti; escríbenos y eliminaremos uno si lo pides."
           ]
         },
         {
           "id": "device",
           "title": "Datos guardados solo en tu dispositivo",
-          "description": "Nosotros no guardamos estos datos.",
+          "description": "Nosotros no tenemos estos datos.",
           "items": [
-            "Los horarios de oración, el Corán, el planificador y otros datos de adoración se guardan solo en tu dispositivo, no en nuestros servidores.",
-            "Desinstalar la aplicación o borrar su almacenamiento los elimina."
+            "Los datos de horarios de oración, Corán, planificador y demás adoración se guardan solo en tu dispositivo, no en nuestros servidores.",
+            "Desinstalar la app o borrar su almacenamiento los elimina."
           ]
         }
       ],
       "contactTitle": "¿Necesitas ayuda?",
-      "contactDescription": "Escríbenos si tienes una pregunta sobre cómo eliminar tu cuenta."
+      "contactDescription": "Escríbenos si tienes una pregunta sobre cómo eliminar tus datos."
     },
     "fr": {
-      "title": "Supprimer votre compte",
-      "intro": "Cette page explique comment supprimer votre compte Muslim Flow et les données qui y sont liées. Un compte Muslim Flow n’est nécessaire que pour la Communauté (bêta), facultative. Les horaires de prière, le Coran, le planificateur et les autres fonctions d’adoration n’exigent aucun compte. Rejoindre la campagne Fajr facultative crée aussi un identifiant de membre aléatoire que vous pouvez supprimer ici.",
-      "updatedLabel": "Dernière mise à jour 2026-12-05",
+      "title": "Supprimer vos données",
+      "intro": "Muslim Flow n’a pas de comptes utilisateurs. Les seules données que nous conservons en ligne sont le dossier de membre facultatif de Rijal al-Fajr. Cette page explique comment le supprimer. Les horaires de prière, le Coran, le planificateur et les autres fonctions d’adoration gardent leurs données uniquement sur votre appareil.",
+      "updatedLabel": "Dernière mise à jour 2026-12-12",
       "developerLabel": "Développeur",
       "sections": [
         {
           "id": "inApp",
-          "title": "Supprimer votre compte dans l’application",
-          "description": "Utilisez cette méthode si vous pouvez ouvrir l’application.",
+          "title": "Supprimer vos données Rijal al-Fajr dans l’application",
+          "description": "À utiliser si vous pouvez ouvrir l’application.",
           "items": [
-            "Ouvrez Muslim Flow et connectez-vous à la Communauté.",
-            "Allez dans Communauté > Menu > Réglages > Supprimer le compte.",
-            "Confirmez lorsque l’application vous le demande."
+            "Ouvrez Muslim Flow et allez dans Rijal al-Fajr.",
+            "Ouvrez les Réglages et touchez « Supprimer mes données Fajr ».",
+            "Confirmez lorsque c’est demandé. Les données sont supprimées de notre serveur immédiatement."
           ]
         },
         {
           "id": "email",
           "title": "Si vous ne pouvez pas ouvrir l’application",
-          "description": "Demandez-le-nous par e-mail.",
+          "description": "Demandez-nous par e-mail.",
           "items": [
-            "Envoyez un e-mail à muslimsites.contact@gmail.com depuis l’adresse e-mail de votre compte.",
-            "Utilisez l’objet « Delete my Muslim Flow account ».",
-            "Nous supprimons le compte dans un délai de 30 jours."
-          ]
-        },
-        {
-          "id": "fajr",
-          "title": "Supprimer vos données de la campagne Fajr",
-          "description": "La campagne Fajr ne demande aucun compte. La rejoindre crée un identifiant de membre aléatoire (comme RF1234567) avec un pseudo et un code pays. Vous pouvez tout supprimer.",
-          "items": [
-            "Dans l’app : ouvrez Fajr > Réglages > Supprimer mes données Fajr et confirmez. Cette option apparaît 7 jours après l’inscription.",
-            "Par e-mail, à tout moment : écrivez à muslimsites.contact@gmail.com avec l’objet « Delete my Fajr data » et votre identifiant de membre (affiché dans l’app), ou votre pseudo et votre pays. Nous supprimons sous 30 jours.",
-            "Ce qui est supprimé : votre fiche de membre (identifiant, pseudo, pays, décalage horaire, code de récupération), vos résultats quotidiens et les signalements vous concernant.",
-            "Si vous n’ouvrez pas l’app pendant 90 jours, vos données Fajr sont supprimées automatiquement.",
-            "Les réglages d’alarme et l’historique Fajr conservés sur votre téléphone restent sur votre appareil ; désinstaller l’app ou vider son stockage les supprime."
+            "Envoyez un e-mail à muslimsites.contact@gmail.com avec votre identifiant de membre (affiché dans Rijal al-Fajr > Réglages).",
+            "Utilisez l’objet « Delete my Muslim Flow data ».",
+            "Nous supprimons les données sous 30 jours."
           ]
         },
         {
           "id": "deleted",
           "title": "Ce qui est supprimé",
-          "description": "Ces éléments sont supprimés lorsque votre compte est supprimé.",
+          "description": "Ces éléments sont supprimés lorsque vous effacez vos données Fajr.",
           "items": [
-            "Votre connexion",
-            "Votre profil",
-            "Vos publications et commentaires",
-            "Vos mentions J’aime et vos abonnements",
-            "Vos publications enregistrées",
-            "Votre historique des publications vues",
-            "Vos blocages et mises en sourdine",
-            "Vos notifications",
-            "Les images, vidéos et fichiers vocaux que vous avez envoyés"
+            "Votre dossier de membre (identifiant de membre aléatoire, pseudo, pays et décalage horaire)",
+            "Vos enregistrements quotidiens de réveil",
+            "Votre code de récupération (seule son empreinte à sens unique est conservée)",
+            "La clé secrète et tous les réglages de Rijal al-Fajr sur votre téléphone"
           ]
         },
         {
           "id": "kept",
-          "title": "Ce qui peut être conservé",
-          "description": "Certains enregistrements peuvent être conservés lorsque c’est nécessaire pour préserver la sécurité de la Communauté.",
+          "title": "Suppression automatique et autres données",
+          "description": "Rien n’est conservé à votre sujet après la suppression.",
           "items": [
-            "Les signalements et les enregistrements des actions des modérateurs.",
-            "L’adresse e-mail d’un compte suspendu pour non-respect des règles, afin qu’il ne puisse pas se réinscrire.",
-            "Un journal privé de lutte contre les abus, de courte durée. Il n’est conservé que quelques jours."
+            "Si vous n’ouvrez pas l’application pendant 90 jours, le serveur supprime lui-même votre dossier Rijal al-Fajr.",
+            "Désinstaller l’application seule ne supprime pas le dossier du serveur avant ce nettoyage de 90 jours ; utilisez donc d’abord le bouton.",
+            "Les signalements de problèmes et idées que vous avez envoyés ne sont pas liés à vous ; écrivez-nous et nous en supprimerons un sur demande."
           ]
         },
         {
           "id": "device",
           "title": "Données stockées uniquement sur votre appareil",
-          "description": "Nous ne conservons pas ces données.",
+          "description": "Nous ne détenons pas ces données.",
           "items": [
-            "Les horaires de prière, le Coran, le planificateur et les autres données de culte sont stockés uniquement sur votre appareil, pas chez nous.",
-            "Désinstaller l’application ou vider son stockage les supprime."
+            "Les données de prière, de Coran, de planificateur et d’adoration sont stockées uniquement sur votre appareil, pas chez nous.",
+            "Désinstaller l’application ou effacer son stockage les supprime."
           ]
         }
       ],
       "contactTitle": "Besoin d’aide ?",
-      "contactDescription": "Écrivez-nous si vous avez une question sur la suppression de votre compte."
+      "contactDescription": "Écrivez-nous si vous avez une question sur la suppression de vos données."
     },
     "tr": {
-      "title": "Hesabınızı silin",
-      "intro": "Bu sayfa, Muslim Flow hesabınızı ve hesaba bağlı verileri nasıl sileceğinizi açıklar. Muslim Flow hesabı yalnızca isteğe bağlı Topluluk (Beta) için gerekir. Namaz vakitleri, Kur'an, planlayıcı ve diğer ibadet özellikleri için hesap gerekmez. İsteğe bağlı Fecir kampanyasına katılmak, burada silebileceğiniz rastgele bir üye kimliği de oluşturur.",
-      "updatedLabel": "Son güncelleme 2026-12-05",
+      "title": "Verilerinizi silin",
+      "intro": "Muslim Flow’da kullanıcı hesabı yoktur. Çevrimiçi tuttuğumuz tek veri, isteğe bağlı Rical el-Fecr üye kaydıdır. Bu sayfa onu nasıl sileceğinizi anlatır. Namaz vakitleri, Kur’an, planlayıcı ve diğer ibadet özellikleri verilerini yalnızca cihazınızda tutar.",
+      "updatedLabel": "Son güncelleme 2026-12-12",
       "developerLabel": "Geliştirici",
       "sections": [
         {
           "id": "inApp",
-          "title": "Hesabınızı uygulama içinden silin",
-          "description": "Uygulamayı açabiliyorsanız bu yolu kullanın.",
+          "title": "Rical el-Fecr verilerinizi uygulamada silin",
+          "description": "Uygulamayı açabiliyorsanız bunu kullanın.",
           "items": [
-            "Muslim Flow'u açın ve Topluluğa giriş yapın.",
-            "Topluluk > Menü > Ayarlar > Hesabı sil yolunu izleyin.",
-            "İstendiğinde onaylayın."
+            "Muslim Flow’u açın ve Rical el-Fecr’e gidin.",
+            "Ayarlar’ı açın ve “Fajr verilerimi sil” düğmesine dokunun.",
+            "İstendiğinde onaylayın. Veriler sunucumuzdan hemen silinir."
           ]
         },
         {
@@ -410,153 +325,119 @@
           "title": "Uygulamayı açamıyorsanız",
           "description": "Bize e-postayla bildirin.",
           "items": [
-            "Hesabınızın e-posta adresinden muslimsites.contact@gmail.com adresine bir e-posta gönderin.",
-            "Konu olarak “Delete my Muslim Flow account” yazın.",
-            "Hesabı 30 gün içinde sileriz."
-          ]
-        },
-        {
-          "id": "fajr",
-          "title": "Fecir kampanyası verilerinizi silin",
-          "description": "Fecir kampanyası hesap gerektirmez. Katılmak, takma ad ve ülke koduyla birlikte rastgele bir üye kimliği (RF1234567 gibi) oluşturur. Hepsini silebilirsiniz.",
-          "items": [
-            "Uygulamada: Fecir > Ayarlar > Fecir verilerimi sil yolunu açıp onaylayın. Bu seçenek katıldıktan 7 gün sonra görünür.",
-            "E-postayla, istediğiniz zaman: muslimsites.contact@gmail.com adresine “Delete my Fajr data” konusuyla ve üye kimliğinizle (uygulamada görünür) ya da takma adınız ve ülkenizle yazın. 30 gün içinde sileriz.",
-            "Silinenler: üye kaydınız (üye kimliği, takma ad, ülke, saat dilimi farkı, kurtarma kodu), günlük sonuçlarınız ve hakkınızdaki şikâyetler.",
-            "Uygulamayı 90 gün açmazsanız Fecir verileriniz otomatik olarak silinir.",
-            "Telefonunuzda saklanan alarm ayarları ve Fecir geçmişi cihazınızda kalır; uygulamayı kaldırmak veya depolamasını temizlemek bunları siler."
+            "muslimsites.contact@gmail.com adresine üye kimliğinizle (Rical el-Fecr > Ayarlar’da görünür) bir e-posta gönderin.",
+            "Konu olarak “Delete my Muslim Flow data” yazın.",
+            "Verileri 30 gün içinde sileriz."
           ]
         },
         {
           "id": "deleted",
-          "title": "Nelerin silindiği",
-          "description": "Hesabınız silindiğinde bunlar kaldırılır.",
+          "title": "Neler silinir",
+          "description": "Fajr verilerinizi sildiğinizde bunlar kaldırılır.",
           "items": [
-            "Giriş bilgileriniz",
-            "Profiliniz",
-            "Gönderileriniz ve yorumlarınız",
-            "Beğenileriniz ve takipleriniz",
-            "Kaydettiğiniz gönderiler",
-            "Görüntülediğiniz gönderilerin geçmişi",
-            "Engellemeleriniz ve sessize almalarınız",
-            "Bildirimleriniz",
-            "Yüklediğiniz resim, video ve ses dosyaları"
+            "Üye kaydınız (rastgele üye kimliği, takma ad, ülke ve saat dilimi farkı)",
+            "Günlük uyanma kayıtlarınız",
+            "Kurtarma kodunuz (yalnızca tek yönlü özeti saklanır)",
+            "Telefonunuzdaki gizli anahtar ve tüm Rical el-Fecr ayarları"
           ]
         },
         {
           "id": "kept",
-          "title": "Nelerin saklanabileceği",
-          "description": "Topluluğu güvende tutmak için gerektiğinde bazı kayıtlar saklanabilir.",
+          "title": "Otomatik silme ve diğer veriler",
+          "description": "Silmeden sonra sizinle ilgili hiçbir şey tutulmaz.",
           "items": [
-            "Şikâyetler ve moderatör eylem kayıtları.",
-            "Kuralları ihlal ettiği için askıya alınmış bir hesabın e-posta adresi (yeniden kaydolamasın diye).",
-            "Kısa ömürlü, özel bir kötüye kullanım kaydı. Yalnızca birkaç gün saklanır."
+            "Uygulamayı 90 gün açmazsanız sunucu Rical el-Fecr kaydınızı kendiliğinden siler.",
+            "Uygulamayı yalnızca kaldırmak, bu 90 günlük temizlikten önce sunucudaki kaydı silmez; bu yüzden önce düğmeyi kullanın.",
+            "Gönderdiğiniz sorun bildirimleri ve fikirler sizinle ilişkilendirilmez; bize yazın, isteğiniz üzerine birini sileriz."
           ]
         },
         {
           "id": "device",
           "title": "Yalnızca cihazınızda saklanan veriler",
-          "description": "Bu verileri biz tutmayız.",
+          "description": "Bu verileri biz tutmuyoruz.",
           "items": [
-            "Namaz vakitleri, Kur'an, planlayıcı ve diğer ibadet verileri yalnızca cihazınızda saklanır, bizde değil.",
-            "Uygulamayı kaldırmak veya depolamasını temizlemek bunları siler."
+            "Namaz vakitleri, Kur’an, planlayıcı ve diğer ibadet verileri yalnızca cihazınızda saklanır, bizde değil.",
+            "Uygulamayı kaldırmak veya depolamasını temizlemek onları siler."
           ]
         }
       ],
       "contactTitle": "Yardıma mı ihtiyacınız var?",
-      "contactDescription": "Hesabınızı silmeyle ilgili bir sorunuz varsa bize yazın."
+      "contactDescription": "Verilerinizi silmekle ilgili bir sorunuz varsa bize yazın."
     },
     "id": {
-      "title": "Hapus akun Anda",
-      "intro": "Halaman ini menjelaskan cara menghapus akun Muslim Flow Anda dan data yang terkait. Akun Muslim Flow hanya diperlukan untuk Komunitas (Beta) yang opsional. Waktu salat, Al-Qur'an, perencana, dan fitur ibadah lainnya tidak memerlukan akun. Bergabung dengan kampanye Subuh opsional juga membuat ID anggota acak yang dapat Anda hapus di sini.",
-      "updatedLabel": "Terakhir diperbarui 2026-12-05",
+      "title": "Hapus data Anda",
+      "intro": "Muslim Flow tidak memiliki akun pengguna. Satu-satunya data yang kami simpan secara online adalah catatan anggota Rijal al-Fajr yang bersifat opsional. Halaman ini menjelaskan cara menghapusnya. Waktu salat, Al-Qur’an, perencana, dan fitur ibadah lain menyimpan datanya hanya di perangkat Anda.",
+      "updatedLabel": "Terakhir diperbarui 2026-12-12",
       "developerLabel": "Pengembang",
       "sections": [
         {
           "id": "inApp",
-          "title": "Hapus akun Anda di aplikasi",
-          "description": "Gunakan cara ini jika Anda dapat membuka aplikasi.",
+          "title": "Hapus data Rijal al-Fajr di aplikasi",
+          "description": "Gunakan ini jika Anda bisa membuka aplikasi.",
           "items": [
-            "Buka Muslim Flow dan masuk ke Komunitas.",
-            "Buka Komunitas > Menu > Pengaturan > Hapus akun.",
-            "Konfirmasi saat diminta."
+            "Buka Muslim Flow dan masuk ke Rijal al-Fajr.",
+            "Buka Pengaturan lalu ketuk “Hapus data Subuh saya”.",
+            "Konfirmasi saat diminta. Data langsung dihapus dari server kami."
           ]
         },
         {
           "id": "email",
-          "title": "Jika Anda tidak dapat membuka aplikasi",
-          "description": "Minta kepada kami lewat email.",
+          "title": "Jika Anda tidak bisa membuka aplikasi",
+          "description": "Hubungi kami lewat e-mail.",
           "items": [
-            "Kirim email ke muslimsites.contact@gmail.com dari alamat email akun Anda.",
-            "Gunakan subjek “Delete my Muslim Flow account”.",
-            "Kami menghapus akun dalam waktu 30 hari."
-          ]
-        },
-        {
-          "id": "fajr",
-          "title": "Hapus data kampanye Subuh Anda",
-          "description": "Kampanye Subuh tidak memerlukan akun. Bergabung membuat ID anggota acak (seperti RF1234567) dengan nama panggilan dan kode negara. Anda dapat menghapus semuanya.",
-          "items": [
-            "Di aplikasi: buka Subuh > Pengaturan > Hapus data Subuh saya lalu konfirmasi. Opsi ini muncul 7 hari setelah Anda bergabung.",
-            "Lewat e-mail, kapan saja: tulis ke muslimsites.contact@gmail.com dengan subjek “Delete my Fajr data” dan ID anggota Anda (terlihat di aplikasi), atau nama panggilan dan negara Anda. Kami menghapusnya dalam 30 hari.",
-            "Yang dihapus: catatan anggota Anda (ID anggota, nama panggilan, negara, selisih zona waktu, kode pemulihan), hasil harian Anda, dan laporan tentang Anda.",
-            "Jika Anda tidak membuka aplikasi selama 90 hari, data Subuh Anda dihapus otomatis.",
-            "Pengaturan alarm dan riwayat Subuh yang tersimpan di ponsel Anda tetap di perangkat Anda; menghapus aplikasi atau mengosongkan penyimpanannya menghilangkannya."
+            "Kirim e-mail ke muslimsites.contact@gmail.com beserta ID anggota Anda (terlihat di Rijal al-Fajr > Pengaturan).",
+            "Gunakan subjek “Delete my Muslim Flow data”.",
+            "Kami menghapus data dalam 30 hari."
           ]
         },
         {
           "id": "deleted",
-          "title": "Yang dihapus",
-          "description": "Hal-hal ini dihapus saat akun Anda dihapus.",
+          "title": "Apa yang dihapus",
+          "description": "Ini dihapus saat Anda menghapus data Subuh Anda.",
           "items": [
-            "Data masuk Anda",
-            "Profil Anda",
-            "Postingan dan komentar Anda",
-            "Suka dan yang Anda ikuti",
-            "Postingan tersimpan Anda",
-            "Riwayat postingan yang telah Anda lihat",
-            "Blokir dan bisukan Anda",
-            "Notifikasi Anda",
-            "Gambar, video, dan file suara yang Anda unggah"
+            "Catatan anggota Anda (ID anggota acak, nama panggilan, negara, dan selisih zona waktu)",
+            "Catatan bangun harian Anda",
+            "Kode pemulihan Anda (hanya hash satu arahnya yang disimpan)",
+            "Kunci rahasia dan semua pengaturan Rijal al-Fajr di ponsel Anda"
           ]
         },
         {
           "id": "kept",
-          "title": "Yang mungkin disimpan",
-          "description": "Beberapa catatan mungkin disimpan bila diperlukan untuk menjaga keamanan Komunitas.",
+          "title": "Penghapusan otomatis dan data lain",
+          "description": "Tidak ada yang disimpan tentang Anda setelah penghapusan.",
           "items": [
-            "Laporan dan catatan tindakan moderator.",
-            "Alamat email akun yang ditangguhkan karena melanggar aturan, agar tidak dapat mendaftar lagi.",
-            "Log penyalahgunaan pribadi yang berumur pendek. Log ini hanya disimpan beberapa hari."
+            "Jika Anda tidak membuka aplikasi selama 90 hari, server menghapus sendiri catatan Rijal al-Fajr Anda.",
+            "Hanya mencopot aplikasi tidak menghapus catatan di server sebelum pembersihan 90 hari itu, jadi gunakan tombolnya terlebih dahulu.",
+            "Laporan masalah dan ide yang Anda kirim tidak terkait dengan Anda; tulis kepada kami dan kami akan menghapusnya jika diminta."
           ]
         },
         {
           "id": "device",
-          "title": "Data yang hanya disimpan di perangkat Anda",
+          "title": "Data yang hanya tersimpan di perangkat Anda",
           "description": "Kami tidak menyimpan data ini.",
           "items": [
-            "Waktu salat, Al-Qur'an, perencana, dan data ibadah lainnya hanya disimpan di perangkat Anda, bukan oleh kami.",
-            "Menghapus aplikasi atau membersihkan penyimpanannya akan menghapusnya."
+            "Data waktu salat, Al-Qur’an, perencana, dan ibadah lain hanya tersimpan di perangkat Anda, bukan oleh kami.",
+            "Mencopot aplikasi atau menghapus penyimpanannya akan menghilangkannya."
           ]
         }
       ],
       "contactTitle": "Butuh bantuan?",
-      "contactDescription": "Tulis kepada kami jika Anda punya pertanyaan tentang penghapusan akun Anda."
+      "contactDescription": "Tulis kepada kami jika ada pertanyaan tentang menghapus data Anda."
     },
     "ur": {
-      "title": "اپنا اکاؤنٹ حذف کریں",
-      "intro": "یہ صفحہ بتاتا ہے کہ اپنا Muslim Flow اکاؤنٹ اور اس سے جڑا ڈیٹا کیسے حذف کیا جائے۔ Muslim Flow اکاؤنٹ صرف اختیاری کمیونٹی (بیٹا) کے لیے درکار ہے۔ اوقاتِ نماز، قرآن، پلانر اور عبادت کی دیگر خصوصیات کے لیے اکاؤنٹ کی ضرورت نہیں۔ اختیاری فجر مہم میں شامل ہونے سے ایک بے ترتیب ممبر آئی ڈی بھی بنتی ہے جسے آپ یہاں حذف کر سکتے ہیں۔",
-      "updatedLabel": "آخری بار اپ ڈیٹ 2026-12-05",
+      "title": "اپنا ڈیٹا حذف کریں",
+      "intro": "Muslim Flow میں صارف اکاؤنٹس نہیں ہیں۔ آن لائن ہم صرف رجال الفجر کا اختیاری رکنیت ریکارڈ رکھتے ہیں۔ یہ صفحہ بتاتا ہے کہ اسے کیسے حذف کریں۔ نماز کے اوقات، قرآن، پلانر اور عبادت کی دیگر خصوصیات کا ڈیٹا صرف آپ کے آلے پر رہتا ہے۔",
+      "updatedLabel": "آخری بار اپ ڈیٹ 2026-12-12",
       "developerLabel": "ڈیولپر",
       "sections": [
         {
           "id": "inApp",
-          "title": "ایپ میں اپنا اکاؤنٹ حذف کریں",
+          "title": "ایپ میں اپنا رجال الفجر ڈیٹا حذف کریں",
           "description": "اگر آپ ایپ کھول سکتے ہیں تو یہ طریقہ استعمال کریں۔",
           "items": [
-            "Muslim Flow کھولیں اور کمیونٹی میں سائن اِن کریں۔",
-            "کمیونٹی > مینو > ترتیبات > اکاؤنٹ حذف کریں پر جائیں۔",
-            "پوچھے جانے پر تصدیق کریں۔"
+            "Muslim Flow کھولیں اور رجال الفجر میں جائیں۔",
+            "ترتیبات کھولیں اور “میرا فجر ڈیٹا حذف کریں” پر ٹیپ کریں۔",
+            "پوچھنے پر تصدیق کریں۔ ڈیٹا ہمارے سرور سے فوراً حذف ہو جاتا ہے۔"
           ]
         },
         {
@@ -564,61 +445,44 @@
           "title": "اگر آپ ایپ نہیں کھول سکتے",
           "description": "ہمیں ای میل کے ذریعے بتائیں۔",
           "items": [
-            "اپنے اکاؤنٹ کے ای میل پتے سے muslimsites.contact@gmail.com پر ای میل بھیجیں۔",
-            "موضوع (سبجیکٹ) میں “Delete my Muslim Flow account” لکھیں۔",
-            "ہم اکاؤنٹ 30 دن کے اندر حذف کر دیتے ہیں۔"
-          ]
-        },
-        {
-          "id": "fajr",
-          "title": "اپنی فجر مہم کا ڈیٹا حذف کریں",
-          "description": "فجر مہم اکاؤنٹ نہیں مانگتی۔ شامل ہونے سے عرفی نام اور ملک کوڈ کے ساتھ ایک بے ترتیب ممبر آئی ڈی (جیسے RF1234567) بنتی ہے۔ آپ سب کچھ حذف کر سکتے ہیں۔",
-          "items": [
-            "ایپ میں: فجر > سیٹنگز > میرا فجر ڈیٹا حذف کریں کھولیں اور تصدیق کریں۔ یہ آپشن شمولیت کے 7 دن بعد نظر آتا ہے۔",
-            "ای میل سے، کسی بھی وقت: muslimsites.contact@gmail.com پر موضوع “Delete my Fajr data” کے ساتھ اپنی ممبر آئی ڈی (ایپ میں نظر آتی ہے) یا اپنے عرفی نام اور ملک کے ساتھ لکھیں۔ ہم 30 دن میں حذف کر دیتے ہیں۔",
-            "جو حذف ہوتا ہے: آپ کا ممبر ریکارڈ (ممبر آئی ڈی، عرفی نام، ملک، ٹائم زون کا فرق، ریکوری کوڈ)، آپ کے روزانہ نتائج اور آپ کے بارے میں شکایات۔",
-            "اگر آپ 90 دن تک ایپ نہ کھولیں تو آپ کا فجر ڈیٹا خود بخود حذف ہو جاتا ہے۔",
-            "آپ کے فون پر محفوظ الارم کی ترتیبات اور فجر کی تاریخ آپ کے آلے پر رہتی ہے؛ ایپ ہٹانے یا اس کا اسٹوریج صاف کرنے سے ختم ہو جاتی ہے۔"
+            "اپنے رکنیت آئی ڈی (رجال الفجر > ترتیبات میں نظر آتی ہے) کے ساتھ muslimsites.contact@gmail.com پر ای میل بھیجیں۔",
+            "موضوع میں “Delete my Muslim Flow data” لکھیں۔",
+            "ہم 30 دن کے اندر ڈیٹا حذف کر دیتے ہیں۔"
           ]
         },
         {
           "id": "deleted",
           "title": "کیا حذف ہوتا ہے",
-          "description": "اکاؤنٹ حذف ہونے پر یہ سب ہٹا دیا جاتا ہے۔",
+          "description": "جب آپ اپنا فجر ڈیٹا حذف کرتے ہیں تو یہ ہٹا دیا جاتا ہے۔",
           "items": [
-            "آپ کا سائن اِن",
-            "آپ کا پروفائل",
-            "آپ کی پوسٹس اور تبصرے",
-            "آپ کے لائکس اور فالو",
-            "آپ کی محفوظ کردہ پوسٹس",
-            "آپ کی دیکھی گئی پوسٹس کی تاریخ",
-            "آپ کے بلاک اور میوٹ",
-            "آپ کے نوٹیفکیشن",
-            "آپ کی اپ لوڈ کی ہوئی تصاویر، ویڈیوز اور آواز کی فائلیں"
+            "آپ کا رکنیت ریکارڈ (بے ترتیب رکنیت آئی ڈی، عرفی نام، ملک اور ٹائم زون کا فرق)",
+            "آپ کے روزانہ جاگنے کے ریکارڈ",
+            "آپ کا بحالی کوڈ (صرف اس کا یک طرفہ ہیش محفوظ ہوتا ہے)",
+            "آپ کے فون پر خفیہ کلید اور رجال الفجر کی تمام ترتیبات"
           ]
         },
         {
           "id": "kept",
-          "title": "کیا رکھا جا سکتا ہے",
-          "description": "کمیونٹی کو محفوظ رکھنے کے لیے ضرورت پڑنے پر کچھ ریکارڈ رکھے جا سکتے ہیں۔",
+          "title": "خودکار حذف اور دیگر ڈیٹا",
+          "description": "حذف کے بعد آپ کے بارے میں کچھ نہیں رکھا جاتا۔",
           "items": [
-            "رپورٹس اور ماڈریٹرز کے اقدامات کا ریکارڈ۔",
-            "قواعد توڑنے پر معطل کیے گئے اکاؤنٹ کا ای میل پتہ تاکہ وہ دوبارہ سائن اپ نہ کر سکے۔",
-            "غلط استعمال کا ایک نجی، مختصر مدت کا لاگ۔ یہ صرف چند دن رکھا جاتا ہے۔"
+            "اگر آپ 90 دن تک ایپ نہ کھولیں تو سرور آپ کا رجال الفجر ریکارڈ خود حذف کر دیتا ہے۔",
+            "صرف ایپ ان انسٹال کرنے سے سرور کا ریکارڈ 90 دن کی صفائی سے پہلے حذف نہیں ہوتا، اس لیے پہلے بٹن استعمال کریں۔",
+            "آپ کی بھیجی ہوئی مسائل کی رپورٹیں اور آئیڈیاز آپ سے منسلک نہیں ہوتے؛ ہمیں لکھیں، درخواست پر ہم کوئی بھی حذف کر دیں گے۔"
           ]
         },
         {
           "id": "device",
-          "title": "ڈیٹا جو صرف آپ کے آلے پر ہے",
+          "title": "صرف آپ کے آلے پر محفوظ ڈیٹا",
           "description": "یہ ڈیٹا ہمارے پاس نہیں ہوتا۔",
           "items": [
-            "اوقاتِ نماز، قرآن، پلانر اور عبادت کا دیگر ڈیٹا صرف آپ کے آلے پر محفوظ ہوتا ہے، ہمارے پاس نہیں۔",
-            "ایپ ان انسٹال کرنے یا اس کا اسٹوریج صاف کرنے سے یہ ہٹ جاتا ہے۔"
+            "نماز کے اوقات، قرآن، پلانر اور دیگر عبادت کا ڈیٹا صرف آپ کے آلے پر محفوظ رہتا ہے، ہمارے پاس نہیں۔",
+            "ایپ ان انسٹال کرنے یا اس کی اسٹوریج صاف کرنے سے یہ ہٹ جاتا ہے۔"
           ]
         }
       ],
       "contactTitle": "مدد چاہیے؟",
-      "contactDescription": "اکاؤنٹ حذف کرنے کے بارے میں کوئی سوال ہو تو ہمیں لکھیں۔"
+      "contactDescription": "اپنا ڈیٹا حذف کرنے کے بارے میں سوال ہو تو ہمیں لکھیں۔"
     }
   }
 }
